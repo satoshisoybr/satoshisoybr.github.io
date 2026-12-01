@@ -1,200 +1,10 @@
 {
-  "edition": "2026-11-27",
-  "cutoff": "2026-11-27T20:04:57.501629-03:00",
-  "window_start": "2026-10-29",
-  "window_end": "2026-11-27",
+  "edition": "2026-12-01",
+  "cutoff": "2026-12-01T02:19:56.492544-03:00",
+  "window_start": "2026-11-02",
+  "window_end": "2026-12-01",
   "rows": {
     "Paranaguá": [
-      {
-        "date": "2026-10-29",
-        "port": "Paranaguá",
-        "sources": {
-          "fx": {
-            "date": "2026-10-29",
-            "url": "https://oinvestimentocerto.com/dolar-outubro-2026/",
-            "published_at": null,
-            "consulted_at": "2026-11-24T12:07:34.463560-03:00"
-          },
-          "cbot": {
-            "date": "2026-10-29",
-            "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/soja-bolsa-de-chicago-cme-group",
-            "published_at": null,
-            "consulted_at": "2026-11-24T12:07:34.463560-03:00"
-          },
-          "premium": {
-            "date": "2026-10-29",
-            "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/premio-soja-paranagua-pr",
-            "published_at": null,
-            "consulted_at": "2026-11-24T12:07:34.463560-03:00"
-          },
-          "physical_brl_raw": {
-            "date": "2026-10-29",
-            "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/soja-indicador-cepea-esalq-porto-paranagua",
-            "published_at": null,
-            "consulted_at": "2026-11-24T12:07:34.463560-03:00"
-          }
-        },
-        "contract": "ZSX26",
-        "premium_condition": "embarque nov/26; base CBOT não confirmada",
-        "fx": "5.3744",
-        "cbot": "12.1975",
-        "premium": "1.4",
-        "physical_brl_raw": "158.28",
-        "chicago_brl": "144.52",
-        "premium_brl": "16.59",
-        "sum": "161.11",
-        "physical": "158.28",
-        "physical_usd": "13.35864202617465243473698062",
-        "residual": "-2.83",
-        "sum_status": "estimativa indicativa, base do prêmio não confirmada",
-        "bitcoin": {
-          "chicago_brl": "34523.45",
-          "premium_brl": "3963.08",
-          "physical": "37810.49",
-          "residual": "-676.04",
-          "sum": "38486.53",
-          "usd": "1283.86",
-          "btc_brl": "418614.00000000",
-          "reference": {
-            "date": "2026-10-29",
-            "price_brl": "418614.00000000",
-            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
-            "observed_at": "2026-10-29T23:59:59.999000-03:00",
-            "consulted_at": "2026-11-24T15:22:35.182791-03:00",
-            "nature": "daily_close",
-            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
-            "source": "Binance"
-          }
-        }
-      },
-      {
-        "date": "2026-10-30",
-        "port": "Paranaguá",
-        "sources": {
-          "fx": {
-            "date": "2026-10-30",
-            "url": "https://oinvestimentocerto.com/dolar-outubro-2026/",
-            "published_at": null,
-            "consulted_at": "2026-11-24T12:07:34.463560-03:00"
-          },
-          "cbot": {
-            "date": "2026-10-30",
-            "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/soja-bolsa-de-chicago-cme-group",
-            "published_at": null,
-            "consulted_at": "2026-11-24T12:07:34.463560-03:00"
-          },
-          "premium": {
-            "date": "2026-10-30",
-            "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/premio-soja-paranagua-pr",
-            "published_at": null,
-            "consulted_at": "2026-11-24T12:07:34.463560-03:00"
-          },
-          "physical_brl_raw": {
-            "date": "2026-10-30",
-            "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/soja-indicador-cepea-esalq-porto-paranagua",
-            "published_at": null,
-            "consulted_at": "2026-11-24T12:07:34.463560-03:00"
-          }
-        },
-        "contract": "ZSX26",
-        "premium_condition": "embarque nov/26; base CBOT não confirmada",
-        "fx": "5.4212",
-        "cbot": "12.2225",
-        "premium": "1.4",
-        "physical_brl_raw": "158.88",
-        "chicago_brl": "146.08",
-        "premium_brl": "16.73",
-        "sum": "162.81",
-        "physical": "158.88",
-        "physical_usd": "13.29352199718409869890403138",
-        "residual": "-3.93",
-        "sum_status": "estimativa indicativa, base do prêmio não confirmada",
-        "bitcoin": {
-          "chicago_brl": "34798.35",
-          "premium_brl": "3985.33",
-          "physical": "37847.50",
-          "residual": "-936.18",
-          "sum": "38783.68",
-          "usd": "1291.41",
-          "btc_brl": "419790.00000000",
-          "reference": {
-            "date": "2026-10-30",
-            "price_brl": "419790.00000000",
-            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
-            "observed_at": "2026-10-30T23:59:59.999000-03:00",
-            "consulted_at": "2026-11-24T15:22:35.182791-03:00",
-            "nature": "daily_close",
-            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
-            "source": "Binance"
-          }
-        }
-      },
-      {
-        "date": "2026-10-31",
-        "port": "Paranaguá",
-        "sources": {},
-        "contract": "ZSX26",
-        "premium_condition": "embarque nov/26; base CBOT não confirmada",
-        "chicago_brl": null,
-        "premium_brl": null,
-        "sum": null,
-        "physical": null,
-        "physical_usd": null,
-        "residual": null,
-        "sum_status": "não disponível",
-        "bitcoin": {
-          "chicago_brl": null,
-          "premium_brl": null,
-          "physical": null,
-          "residual": null,
-          "sum": null,
-          "usd": null,
-          "btc_brl": "417891.00000000",
-          "reference": {
-            "date": "2026-10-31",
-            "price_brl": "417891.00000000",
-            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
-            "observed_at": "2026-10-31T23:59:59.999000-03:00",
-            "consulted_at": "2026-11-24T15:22:35.182791-03:00",
-            "nature": "daily_close",
-            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
-            "source": "Binance"
-          }
-        }
-      },
-      {
-        "date": "2026-11-01",
-        "port": "Paranaguá",
-        "sources": {},
-        "contract": "ZSX26",
-        "premium_condition": "embarque nov/26; base CBOT não confirmada",
-        "chicago_brl": null,
-        "premium_brl": null,
-        "sum": null,
-        "physical": null,
-        "physical_usd": null,
-        "residual": null,
-        "sum_status": "não disponível",
-        "bitcoin": {
-          "chicago_brl": null,
-          "premium_brl": null,
-          "physical": null,
-          "residual": null,
-          "sum": null,
-          "usd": null,
-          "btc_brl": "428150.00000000",
-          "reference": {
-            "date": "2026-11-01",
-            "price_brl": "428150.00000000",
-            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
-            "observed_at": "2026-11-01T23:59:59.999000-03:00",
-            "consulted_at": "2026-11-24T15:22:35.182791-03:00",
-            "nature": "daily_close",
-            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
-            "source": "Binance"
-          }
-        }
-      },
       {
         "date": "2026-11-02",
         "port": "Paranaguá",
@@ -1286,10 +1096,10 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-17-2026'&@f='11-27-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
             "date": "2026-11-23",
             "published_at": "2026-11-23 13:06:23.798289 Brasília",
-            "consulted_at": "2026-11-27T20:04:39.589855-03:00"
+            "consulted_at": "2026-12-01T02:19:31.921941-03:00"
           },
           "cbot": {
             "date": "2026-11-23",
@@ -1348,10 +1158,10 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-17-2026'&@f='11-27-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
             "date": "2026-11-24",
             "published_at": "2026-11-24 13:07:40.485706 Brasília",
-            "consulted_at": "2026-11-27T20:04:39.589867-03:00"
+            "consulted_at": "2026-12-01T02:19:31.922006-03:00"
           }
         },
         "contract": "ZSF27",
@@ -1389,10 +1199,10 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-17-2026'&@f='11-27-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
             "date": "2026-11-25",
             "published_at": "2026-11-25 13:02:42.418138 Brasília",
-            "consulted_at": "2026-11-27T20:04:39.589878-03:00"
+            "consulted_at": "2026-12-01T02:19:31.922019-03:00"
           }
         },
         "fx": "5.88250",
@@ -1428,10 +1238,10 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-17-2026'&@f='11-27-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
             "date": "2026-11-26",
             "published_at": "2026-11-26 13:11:27.937451 Brasília",
-            "consulted_at": "2026-11-27T20:04:39.589888-03:00"
+            "consulted_at": "2026-12-01T02:19:31.922030-03:00"
           }
         },
         "fx": "5.74460",
@@ -1467,13 +1277,142 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-17-2026'&@f='11-27-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
             "date": "2026-11-27",
             "published_at": "2026-11-27 13:21:50.538969 Brasília",
-            "consulted_at": "2026-11-27T20:04:39.589899-03:00"
+            "consulted_at": "2026-12-01T02:19:31.922041-03:00"
           }
         },
         "fx": "5.54300",
+        "chicago_brl": null,
+        "premium_brl": null,
+        "sum": null,
+        "physical": null,
+        "physical_usd": null,
+        "residual": null,
+        "sum_status": "não disponível",
+        "bitcoin": {
+          "chicago_brl": null,
+          "premium_brl": null,
+          "physical": null,
+          "residual": null,
+          "sum": null,
+          "usd": "1644.53",
+          "btc_brl": "337057.00000000",
+          "reference": {
+            "date": "2026-11-27",
+            "price_brl": "337057.00000000",
+            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+            "observed_at": "2026-11-27T23:59:59.999000-03:00",
+            "consulted_at": "2026-12-01T02:19:55.748596-03:00",
+            "nature": "daily_close",
+            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+            "source": "Binance"
+          }
+        }
+      },
+      {
+        "date": "2026-11-28",
+        "port": "Paranaguá",
+        "chicago_brl": null,
+        "premium_brl": null,
+        "sum": null,
+        "physical": null,
+        "physical_usd": null,
+        "residual": null,
+        "sum_status": "não disponível",
+        "bitcoin": {
+          "chicago_brl": null,
+          "premium_brl": null,
+          "physical": null,
+          "residual": null,
+          "sum": null,
+          "usd": null,
+          "btc_brl": "335913.00000000",
+          "reference": {
+            "date": "2026-11-28",
+            "price_brl": "335913.00000000",
+            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+            "observed_at": "2026-11-28T23:59:59.999000-03:00",
+            "consulted_at": "2026-12-01T02:19:55.748596-03:00",
+            "nature": "daily_close",
+            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+            "source": "Binance"
+          }
+        }
+      },
+      {
+        "date": "2026-11-29",
+        "port": "Paranaguá",
+        "chicago_brl": null,
+        "premium_brl": null,
+        "sum": null,
+        "physical": null,
+        "physical_usd": null,
+        "residual": null,
+        "sum_status": "não disponível",
+        "bitcoin": {
+          "chicago_brl": null,
+          "premium_brl": null,
+          "physical": null,
+          "residual": null,
+          "sum": null,
+          "usd": null,
+          "btc_brl": "338632.00000000",
+          "reference": {
+            "date": "2026-11-29",
+            "price_brl": "338632.00000000",
+            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+            "observed_at": "2026-11-29T23:59:59.999000-03:00",
+            "consulted_at": "2026-12-01T02:19:55.748596-03:00",
+            "nature": "daily_close",
+            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+            "source": "Binance"
+          }
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "port": "Paranaguá",
+        "sources": {
+          "fx": {
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
+            "date": "2026-11-30",
+            "published_at": "2026-11-30 13:07:36.316876 Brasília",
+            "consulted_at": "2026-12-01T02:19:31.922051-03:00"
+          }
+        },
+        "fx": "5.55010",
+        "chicago_brl": null,
+        "premium_brl": null,
+        "sum": null,
+        "physical": null,
+        "physical_usd": null,
+        "residual": null,
+        "sum_status": "não disponível",
+        "bitcoin": {
+          "chicago_brl": null,
+          "premium_brl": null,
+          "physical": null,
+          "residual": null,
+          "sum": null,
+          "usd": "1643.52",
+          "btc_brl": "337695.00000000",
+          "reference": {
+            "date": "2026-11-30",
+            "price_brl": "337695.00000000",
+            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+            "observed_at": "2026-11-30T23:59:59.999000-03:00",
+            "consulted_at": "2026-12-01T02:19:55.748596-03:00",
+            "nature": "daily_close",
+            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+            "source": "Binance"
+          }
+        }
+      },
+      {
+        "date": "2026-12-01",
+        "port": "Paranaguá",
         "chicago_brl": null,
         "premium_brl": null,
         "sum": null,
@@ -1494,168 +1433,6 @@
       }
     ],
     "Santos": [
-      {
-        "date": "2026-10-29",
-        "port": "Santos",
-        "sources": {
-          "fx": {
-            "date": "2026-10-29",
-            "url": "https://oinvestimentocerto.com/dolar-outubro-2026/",
-            "published_at": null,
-            "consulted_at": "2026-11-24T12:07:34.463560-03:00"
-          },
-          "cbot": {
-            "date": "2026-10-29",
-            "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/soja-bolsa-de-chicago-cme-group",
-            "published_at": null,
-            "consulted_at": "2026-11-24T12:07:34.463560-03:00"
-          }
-        },
-        "contract": "ZSX26",
-        "premium_condition": "spot Santos; embarque/base CBOT não confirmados",
-        "fx": "5.3744",
-        "cbot": "12.1975",
-        "chicago_brl": "144.52",
-        "premium_brl": null,
-        "sum": null,
-        "physical": null,
-        "physical_usd": null,
-        "residual": null,
-        "sum_status": "não disponível",
-        "bitcoin": {
-          "chicago_brl": "34523.45",
-          "premium_brl": null,
-          "physical": null,
-          "residual": null,
-          "sum": null,
-          "usd": "1283.86",
-          "btc_brl": "418614.00000000",
-          "reference": {
-            "date": "2026-10-29",
-            "price_brl": "418614.00000000",
-            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
-            "observed_at": "2026-10-29T23:59:59.999000-03:00",
-            "consulted_at": "2026-11-24T15:22:35.182791-03:00",
-            "nature": "daily_close",
-            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
-            "source": "Binance"
-          }
-        }
-      },
-      {
-        "date": "2026-10-30",
-        "port": "Santos",
-        "sources": {
-          "fx": {
-            "date": "2026-10-30",
-            "url": "https://oinvestimentocerto.com/dolar-outubro-2026/",
-            "published_at": null,
-            "consulted_at": "2026-11-24T12:07:34.463560-03:00"
-          },
-          "cbot": {
-            "date": "2026-10-30",
-            "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/soja-bolsa-de-chicago-cme-group",
-            "published_at": null,
-            "consulted_at": "2026-11-24T12:07:34.463560-03:00"
-          }
-        },
-        "contract": "ZSX26",
-        "premium_condition": "spot Santos; embarque/base CBOT não confirmados",
-        "fx": "5.4212",
-        "cbot": "12.2225",
-        "chicago_brl": "146.08",
-        "premium_brl": null,
-        "sum": null,
-        "physical": null,
-        "physical_usd": null,
-        "residual": null,
-        "sum_status": "não disponível",
-        "bitcoin": {
-          "chicago_brl": "34798.35",
-          "premium_brl": null,
-          "physical": null,
-          "residual": null,
-          "sum": null,
-          "usd": "1291.41",
-          "btc_brl": "419790.00000000",
-          "reference": {
-            "date": "2026-10-30",
-            "price_brl": "419790.00000000",
-            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
-            "observed_at": "2026-10-30T23:59:59.999000-03:00",
-            "consulted_at": "2026-11-24T15:22:35.182791-03:00",
-            "nature": "daily_close",
-            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
-            "source": "Binance"
-          }
-        }
-      },
-      {
-        "date": "2026-10-31",
-        "port": "Santos",
-        "sources": {},
-        "contract": "ZSX26",
-        "premium_condition": "spot Santos; embarque/base CBOT não confirmados",
-        "chicago_brl": null,
-        "premium_brl": null,
-        "sum": null,
-        "physical": null,
-        "physical_usd": null,
-        "residual": null,
-        "sum_status": "não disponível",
-        "bitcoin": {
-          "chicago_brl": null,
-          "premium_brl": null,
-          "physical": null,
-          "residual": null,
-          "sum": null,
-          "usd": null,
-          "btc_brl": "417891.00000000",
-          "reference": {
-            "date": "2026-10-31",
-            "price_brl": "417891.00000000",
-            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
-            "observed_at": "2026-10-31T23:59:59.999000-03:00",
-            "consulted_at": "2026-11-24T15:22:35.182791-03:00",
-            "nature": "daily_close",
-            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
-            "source": "Binance"
-          }
-        }
-      },
-      {
-        "date": "2026-11-01",
-        "port": "Santos",
-        "sources": {},
-        "contract": "ZSX26",
-        "premium_condition": "spot Santos; embarque/base CBOT não confirmados",
-        "chicago_brl": null,
-        "premium_brl": null,
-        "sum": null,
-        "physical": null,
-        "physical_usd": null,
-        "residual": null,
-        "sum_status": "não disponível",
-        "bitcoin": {
-          "chicago_brl": null,
-          "premium_brl": null,
-          "physical": null,
-          "residual": null,
-          "sum": null,
-          "usd": null,
-          "btc_brl": "428150.00000000",
-          "reference": {
-            "date": "2026-11-01",
-            "price_brl": "428150.00000000",
-            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
-            "observed_at": "2026-11-01T23:59:59.999000-03:00",
-            "consulted_at": "2026-11-24T15:22:35.182791-03:00",
-            "nature": "daily_close",
-            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
-            "source": "Binance"
-          }
-        }
-      },
       {
         "date": "2026-11-02",
         "port": "Santos",
@@ -2649,10 +2426,10 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-17-2026'&@f='11-27-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
             "date": "2026-11-23",
             "published_at": "2026-11-23 13:06:23.798289 Brasília",
-            "consulted_at": "2026-11-27T20:04:39.589855-03:00"
+            "consulted_at": "2026-12-01T02:19:31.921941-03:00"
           },
           "cbot": {
             "date": "2026-11-23",
@@ -2697,10 +2474,10 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-17-2026'&@f='11-27-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
             "date": "2026-11-24",
             "published_at": "2026-11-24 13:07:40.485706 Brasília",
-            "consulted_at": "2026-11-27T20:04:39.589867-03:00"
+            "consulted_at": "2026-12-01T02:19:31.922006-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -2758,10 +2535,10 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-17-2026'&@f='11-27-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
             "date": "2026-11-25",
             "published_at": "2026-11-25 13:02:42.418138 Brasília",
-            "consulted_at": "2026-11-27T20:04:39.589878-03:00"
+            "consulted_at": "2026-12-01T02:19:31.922019-03:00"
           }
         },
         "fx": "5.88250",
@@ -2797,10 +2574,10 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-17-2026'&@f='11-27-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
             "date": "2026-11-26",
             "published_at": "2026-11-26 13:11:27.937451 Brasília",
-            "consulted_at": "2026-11-27T20:04:39.589888-03:00"
+            "consulted_at": "2026-12-01T02:19:31.922030-03:00"
           }
         },
         "fx": "5.74460",
@@ -2836,13 +2613,163 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-17-2026'&@f='11-27-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
             "date": "2026-11-27",
             "published_at": "2026-11-27 13:21:50.538969 Brasília",
-            "consulted_at": "2026-11-27T20:04:39.589899-03:00"
+            "consulted_at": "2026-12-01T02:19:31.922041-03:00"
           }
         },
         "fx": "5.54300",
+        "chicago_brl": null,
+        "premium_brl": null,
+        "sum": null,
+        "physical": null,
+        "physical_usd": null,
+        "residual": null,
+        "sum_status": "não disponível",
+        "bitcoin": {
+          "chicago_brl": null,
+          "premium_brl": null,
+          "physical": null,
+          "residual": null,
+          "sum": null,
+          "usd": "1644.53",
+          "btc_brl": "337057.00000000",
+          "reference": {
+            "date": "2026-11-27",
+            "price_brl": "337057.00000000",
+            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+            "observed_at": "2026-11-27T23:59:59.999000-03:00",
+            "consulted_at": "2026-12-01T02:19:55.748596-03:00",
+            "nature": "daily_close",
+            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+            "source": "Binance"
+          }
+        }
+      },
+      {
+        "date": "2026-11-28",
+        "port": "Santos",
+        "chicago_brl": null,
+        "premium_brl": null,
+        "sum": null,
+        "physical": null,
+        "physical_usd": null,
+        "residual": null,
+        "sum_status": "não disponível",
+        "bitcoin": {
+          "chicago_brl": null,
+          "premium_brl": null,
+          "physical": null,
+          "residual": null,
+          "sum": null,
+          "usd": null,
+          "btc_brl": "335913.00000000",
+          "reference": {
+            "date": "2026-11-28",
+            "price_brl": "335913.00000000",
+            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+            "observed_at": "2026-11-28T23:59:59.999000-03:00",
+            "consulted_at": "2026-12-01T02:19:55.748596-03:00",
+            "nature": "daily_close",
+            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+            "source": "Binance"
+          }
+        }
+      },
+      {
+        "date": "2026-11-29",
+        "port": "Santos",
+        "chicago_brl": null,
+        "premium_brl": null,
+        "sum": null,
+        "physical": null,
+        "physical_usd": null,
+        "residual": null,
+        "sum_status": "não disponível",
+        "bitcoin": {
+          "chicago_brl": null,
+          "premium_brl": null,
+          "physical": null,
+          "residual": null,
+          "sum": null,
+          "usd": null,
+          "btc_brl": "338632.00000000",
+          "reference": {
+            "date": "2026-11-29",
+            "price_brl": "338632.00000000",
+            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+            "observed_at": "2026-11-29T23:59:59.999000-03:00",
+            "consulted_at": "2026-12-01T02:19:55.748596-03:00",
+            "nature": "daily_close",
+            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+            "source": "Binance"
+          }
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "port": "Santos",
+        "sources": {
+          "fx": {
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
+            "date": "2026-11-30",
+            "published_at": "2026-11-30 13:07:36.316876 Brasília",
+            "consulted_at": "2026-12-01T02:19:31.922051-03:00"
+          },
+          "physical_usd_raw": {
+            "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
+            "date": "2026-11-30",
+            "published_at": "2026-12-01T02:00:08-03:00",
+            "consulted_at": "2026-12-01T02:19:32.363072-03:00"
+          },
+          "premium_condition": {
+            "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
+            "date": "2026-11-30",
+            "published_at": "2026-12-01T02:00:08-03:00",
+            "consulted_at": "2026-12-01T02:19:32.363110-03:00"
+          },
+          "premium": {
+            "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
+            "date": "2026-11-30",
+            "published_at": "2026-12-01T02:00:08-03:00",
+            "consulted_at": "2026-12-01T02:19:32.363110-03:00"
+          }
+        },
+        "fx": "5.55010",
+        "physical_usd_raw": "13.663403208772188",
+        "premium_condition": "spot Santos; embarque/base CBOT não confirmados",
+        "premium": "0.960903208772188",
+        "chicago_brl": null,
+        "premium_brl": "11.76",
+        "sum": null,
+        "physical": "167.18",
+        "physical_usd": "13.663403208772188",
+        "residual": null,
+        "sum_status": "não disponível",
+        "bitcoin": {
+          "chicago_brl": null,
+          "premium_brl": "3482.43",
+          "physical": "49506.21",
+          "residual": null,
+          "sum": null,
+          "usd": "1643.52",
+          "btc_brl": "337695.00000000",
+          "reference": {
+            "date": "2026-11-30",
+            "price_brl": "337695.00000000",
+            "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+            "observed_at": "2026-11-30T23:59:59.999000-03:00",
+            "consulted_at": "2026-12-01T02:19:55.748596-03:00",
+            "nature": "daily_close",
+            "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+            "source": "Binance"
+          }
+        }
+      },
+      {
+        "date": "2026-12-01",
+        "port": "Santos",
         "chicago_brl": null,
         "premium_brl": null,
         "sum": null,
@@ -2869,10 +2796,10 @@
       "port": "Paranaguá",
       "sources": {
         "fx": {
-          "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-17-2026'&@f='11-27-2026'&$format=json",
+          "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
           "date": "2026-11-23",
           "published_at": "2026-11-23 13:06:23.798289 Brasília",
-          "consulted_at": "2026-11-27T20:04:39.589855-03:00"
+          "consulted_at": "2026-12-01T02:19:31.921941-03:00"
         },
         "cbot": {
           "date": "2026-11-23",
@@ -2927,60 +2854,59 @@
       }
     },
     "Santos": {
-      "date": "2026-11-24",
+      "date": "2026-11-30",
       "port": "Santos",
       "sources": {
         "fx": {
-          "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-17-2026'&@f='11-27-2026'&$format=json",
-          "date": "2026-11-24",
-          "published_at": "2026-11-24 13:07:40.485706 Brasília",
-          "consulted_at": "2026-11-27T20:04:39.589867-03:00"
+          "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='11-21-2026'&@f='12-01-2026'&$format=json",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30 13:07:36.316876 Brasília",
+          "consulted_at": "2026-12-01T02:19:31.922051-03:00"
         },
         "physical_usd_raw": {
           "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
-          "date": "2026-11-24",
-          "published_at": "2026-11-25T08:30:06-03:00",
-          "consulted_at": "2026-11-25T08:44:37.676631-03:00"
+          "date": "2026-11-30",
+          "published_at": "2026-12-01T02:00:08-03:00",
+          "consulted_at": "2026-12-01T02:19:32.363072-03:00"
         },
         "premium_condition": {
           "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
-          "date": "2026-11-24",
-          "published_at": "2026-11-25T08:30:06-03:00",
-          "consulted_at": "2026-11-25T08:44:37.676667-03:00"
+          "date": "2026-11-30",
+          "published_at": "2026-12-01T02:00:08-03:00",
+          "consulted_at": "2026-12-01T02:19:32.363110-03:00"
         },
         "premium": {
           "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
-          "date": "2026-11-24",
-          "published_at": "2026-11-25T08:30:06-03:00",
-          "consulted_at": "2026-11-25T08:44:37.676667-03:00"
+          "date": "2026-11-30",
+          "published_at": "2026-12-01T02:00:08-03:00",
+          "consulted_at": "2026-12-01T02:19:32.363110-03:00"
         }
       },
-      "contract": "ZSF27",
+      "fx": "5.55010",
+      "physical_usd_raw": "13.663403208772188",
       "premium_condition": "spot Santos; embarque/base CBOT não confirmados",
-      "fx": "5.85730",
-      "physical_usd_raw": "13.577887459002734",
-      "premium": "1.2558874590027335",
+      "premium": "0.960903208772188",
       "chicago_brl": null,
-      "premium_brl": "16.22",
+      "premium_brl": "11.76",
       "sum": null,
-      "physical": "175.33",
-      "physical_usd": "13.577887459002734",
+      "physical": "167.18",
+      "physical_usd": "13.663403208772188",
       "residual": null,
       "sum_status": "não disponível",
       "bitcoin": {
         "chicago_brl": null,
-        "premium_brl": "4628.26",
-        "physical": "50029.10",
+        "premium_brl": "3482.43",
+        "physical": "49506.21",
         "residual": null,
         "sum": null,
-        "usd": "1671.34",
-        "btc_brl": "350456.00000000",
+        "usd": "1643.52",
+        "btc_brl": "337695.00000000",
         "reference": {
-          "date": "2026-11-24",
-          "price_brl": "350456.00000000",
-          "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795489200000&endTime=1795575599999&limit=1000",
-          "observed_at": "2026-11-24T23:59:59.999000-03:00",
-          "consulted_at": "2026-11-25T08:41:39.196526-03:00",
+          "date": "2026-11-30",
+          "price_brl": "337695.00000000",
+          "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+          "observed_at": "2026-11-30T23:59:59.999000-03:00",
+          "consulted_at": "2026-12-01T02:19:55.748596-03:00",
           "nature": "daily_close",
           "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
           "source": "Binance"
@@ -2990,77 +2916,77 @@
   },
   "futures": [
     {
-      "date": "2026-11-26",
+      "date": "2026-11-30",
       "ticker": "SJCH27",
       "family": "SJC",
-      "settlement": "27.4471",
-      "previous_settlement": "27.4471",
+      "settlement": "27.8329",
+      "previous_settlement": "27.9486",
       "unit": "USD/sc 60kg",
-      "volume": null,
-      "number_of_trades": null,
-      "bid": null,
-      "ask": null,
-      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261126.zip",
+      "volume": "129",
+      "number_of_trades": "22",
+      "bid": "27.79",
+      "ask": "28.05",
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261130.zip",
       "publication_time": null,
-      "consulted_at": "2026-11-27T20:04:56.520504-03:00",
-      "archive_entry": "BVBG.086.01_BV000328202611260328000002037525568.xml",
-      "brl_sc": "157.67",
-      "pct": "0",
-      "flow_usd": "0.0000",
-      "flow_brl_estimate": "0.00",
-      "fx": "5.74460",
+      "consulted_at": "2026-12-01T02:19:55.225658-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202611300328000002037046965.xml",
+      "brl_sc": "154.48",
+      "pct": "-0.4139742241114045068447077900",
+      "flow_usd": "52.0650",
+      "flow_brl_estimate": "288.97",
+      "fx": "5.55010",
       "actual_brl": null,
       "bitcoin": {
         "reference": {
-          "date": "2026-11-26",
-          "price_brl": "344024.00000000",
-          "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795575600000&endTime=1795748399999&limit=1000",
-          "observed_at": "2026-11-26T23:59:59.999000-03:00",
-          "consulted_at": "2026-11-27T20:04:57.067390-03:00",
+          "date": "2026-11-30",
+          "price_brl": "337695.00000000",
+          "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+          "observed_at": "2026-11-30T23:59:59.999000-03:00",
+          "consulted_at": "2026-12-01T02:19:55.748596-03:00",
           "nature": "daily_close",
           "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
           "source": "Binance"
         },
-        "reference_sc": "45831.10",
-        "flow_estimate": "0.00",
-        "usd": "1669.83"
+        "reference_sc": "45745.42",
+        "flow_estimate": "85571.30",
+        "usd": "1643.52"
       }
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-30",
       "ticker": "SOYH27",
       "family": "SOY",
-      "settlement": "446.4",
-      "previous_settlement": "446.4",
+      "settlement": "455",
+      "previous_settlement": "456.2",
       "unit": "USD/t",
       "volume": null,
       "number_of_trades": null,
       "bid": null,
       "ask": null,
-      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261126.zip",
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261130.zip",
       "publication_time": null,
-      "consulted_at": "2026-11-27T20:04:55.957954-03:00",
-      "archive_entry": "BVBG.086.01_BV000328202611260328000002037525568.xml",
-      "brl_sc": "153.86",
-      "pct": "0",
-      "flow_usd": "0.000",
-      "flow_brl_estimate": "0.00",
-      "fx": "5.74460",
+      "consulted_at": "2026-12-01T02:19:54.652537-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202611300328000002037046965.xml",
+      "brl_sc": "151.52",
+      "pct": "-0.2630425252082419991231915800",
+      "flow_usd": "32.400",
+      "flow_brl_estimate": "179.82",
+      "fx": "5.55010",
       "actual_brl": null,
       "bitcoin": {
         "reference": {
-          "date": "2026-11-26",
-          "price_brl": "344024.00000000",
-          "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795575600000&endTime=1795748399999&limit=1000",
-          "observed_at": "2026-11-26T23:59:59.999000-03:00",
-          "consulted_at": "2026-11-27T20:04:57.067390-03:00",
+          "date": "2026-11-30",
+          "price_brl": "337695.00000000",
+          "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+          "observed_at": "2026-11-30T23:59:59.999000-03:00",
+          "consulted_at": "2026-12-01T02:19:55.748596-03:00",
           "nature": "daily_close",
           "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
           "source": "Binance"
         },
-        "reference_sc": "44723.62",
-        "flow_estimate": "0.00",
-        "usd": "1669.83"
+        "reference_sc": "44868.89",
+        "flow_estimate": "53249.23",
+        "usd": "1643.52"
       }
     }
   ],
@@ -3075,7 +3001,7 @@
       "premium_brl": null,
       "cost450": null,
       "expired": false,
-      "days": 84,
+      "days": 80,
       "bitcoin": {
         "strike": "45530.29",
         "reference": {
@@ -3101,7 +3027,7 @@
       "premium_brl": null,
       "cost450": null,
       "expired": false,
-      "days": 84,
+      "days": 80,
       "bitcoin": {
         "strike": "43859.45",
         "reference": {
@@ -3121,28 +3047,28 @@
   "five": [
     {
       "label": "SJCH27",
-      "from": "2026-11-18",
-      "to": "2026-11-26",
-      "first_brl": "156.30",
-      "last_brl": "157.67",
-      "delta": "1.37",
-      "pct": "0.8765195137555982085732565579",
+      "from": "2026-11-23",
+      "to": "2026-11-30",
+      "first_brl": "162.24",
+      "last_brl": "154.48",
+      "delta": "-7.76",
+      "pct": "-4.783037475345167652859960552",
       "bitcoin": {
-        "delta": "3627.44",
-        "pct": "8.595083933478755160097489200"
+        "delta": "345.06",
+        "pct": "0.760038026130189276032172400"
       }
     },
     {
       "label": "SOYH27",
-      "from": "2026-11-18",
-      "to": "2026-11-26",
-      "first_brl": "153.11",
-      "last_brl": "153.86",
-      "delta": "0.75",
-      "pct": "0.4898439030762197113186597871",
+      "from": "2026-11-23",
+      "to": "2026-11-30",
+      "first_brl": "158.06",
+      "last_brl": "151.52",
+      "delta": "-6.54",
+      "pct": "-4.137669239529292673668227255",
       "bitcoin": {
-        "delta": "3381.31",
-        "pct": "8.178812456294774046249471800"
+        "delta": "638.24",
+        "pct": "1.442981281079975085150229500"
       }
     },
     {
@@ -3160,34 +3086,33 @@
     },
     {
       "label": "Santos · Físico",
-      "from": "2026-11-09",
-      "to": "2026-11-24",
-      "first_brl": "165.49",
-      "last_brl": "175.33",
-      "delta": "9.84",
-      "pct": "5.945978608979394525348963684",
+      "from": "2026-11-10",
+      "to": "2026-11-30",
+      "first_brl": "168.07",
+      "last_brl": "167.18",
+      "delta": "-0.89",
+      "pct": "-0.5295412625691676087344558815",
       "bitcoin": {
-        "delta": "10037.32",
-        "pct": "25.09845773306414468173209590"
+        "delta": "8657.79",
+        "pct": "21.19492014623821435443525110"
       }
     },
     {
       "label": "Santos · Prêmio",
-      "from": "2026-11-09",
-      "to": "2026-11-24",
-      "first_brl": "19.90",
-      "last_brl": "16.22",
-      "delta": "-3.68",
-      "pct": "-18.49246231155778894472361809",
+      "from": "2026-11-10",
+      "to": "2026-11-30",
+      "first_brl": "20.93",
+      "last_brl": "11.76",
+      "delta": "-9.17",
+      "pct": "-43.81270903010033444816053512",
       "bitcoin": {
-        "delta": "-180.71",
-        "pct": "-3.757769335221471541723071680"
+        "delta": "-1604.48",
+        "pct": "-31.54134828412533345390423656"
       }
     }
   ],
   "warnings": [
-    "fetch_agricultural: HTTPError; captura anterior preservada",
-    "fetch_santos: ValueError; captura anterior preservada"
+    "fetch_agricultural: HTTPError; captura anterior preservada"
   ],
   "news": [
     {
@@ -3211,8 +3136,8 @@
     "status": "Execução GitHub Actions"
   },
   "quality": {
-    "checks": 231,
-    "passed": 231,
+    "checks": 219,
+    "passed": 219,
     "failed": 0
   },
   "config": {
@@ -3507,46 +3432,6 @@
     "status": "Fontes diárias: Binance. Binance é alternativa identificada; não é cotação Bipa.",
     "observations": [
       {
-        "date": "2026-10-29",
-        "price_brl": "418614.00000000",
-        "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
-        "observed_at": "2026-10-29T23:59:59.999000-03:00",
-        "consulted_at": "2026-11-24T15:22:35.182791-03:00",
-        "nature": "daily_close",
-        "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
-        "source": "Binance"
-      },
-      {
-        "date": "2026-10-30",
-        "price_brl": "419790.00000000",
-        "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
-        "observed_at": "2026-10-30T23:59:59.999000-03:00",
-        "consulted_at": "2026-11-24T15:22:35.182791-03:00",
-        "nature": "daily_close",
-        "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
-        "source": "Binance"
-      },
-      {
-        "date": "2026-10-31",
-        "price_brl": "417891.00000000",
-        "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
-        "observed_at": "2026-10-31T23:59:59.999000-03:00",
-        "consulted_at": "2026-11-24T15:22:35.182791-03:00",
-        "nature": "daily_close",
-        "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
-        "source": "Binance"
-      },
-      {
-        "date": "2026-11-01",
-        "price_brl": "428150.00000000",
-        "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
-        "observed_at": "2026-11-01T23:59:59.999000-03:00",
-        "consulted_at": "2026-11-24T15:22:35.182791-03:00",
-        "nature": "daily_close",
-        "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
-        "source": "Binance"
-      },
-      {
         "date": "2026-11-02",
         "price_brl": "419566.00000000",
         "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&limit=35",
@@ -3795,41 +3680,59 @@
         "nature": "daily_close",
         "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
         "source": "Binance"
+      },
+      {
+        "date": "2026-11-27",
+        "price_brl": "337057.00000000",
+        "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+        "observed_at": "2026-11-27T23:59:59.999000-03:00",
+        "consulted_at": "2026-12-01T02:19:55.748596-03:00",
+        "nature": "daily_close",
+        "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+        "source": "Binance"
+      },
+      {
+        "date": "2026-11-28",
+        "price_brl": "335913.00000000",
+        "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+        "observed_at": "2026-11-28T23:59:59.999000-03:00",
+        "consulted_at": "2026-12-01T02:19:55.748596-03:00",
+        "nature": "daily_close",
+        "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+        "source": "Binance"
+      },
+      {
+        "date": "2026-11-29",
+        "price_brl": "338632.00000000",
+        "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+        "observed_at": "2026-11-29T23:59:59.999000-03:00",
+        "consulted_at": "2026-12-01T02:19:55.748596-03:00",
+        "nature": "daily_close",
+        "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+        "source": "Binance"
+      },
+      {
+        "date": "2026-11-30",
+        "price_brl": "337695.00000000",
+        "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1795748400000&endTime=1796093999999&limit=1000",
+        "observed_at": "2026-11-30T23:59:59.999000-03:00",
+        "consulted_at": "2026-12-01T02:19:55.748596-03:00",
+        "nature": "daily_close",
+        "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+        "source": "Binance"
       }
     ],
     "comparison": [
-      {
-        "date": "2026-10-29",
-        "source": "Binance",
-        "btc_brl": "418614.00000000",
-        "fx": "5.3744",
-        "sats_usd": "1283.86",
-        "base_date": "2026-10-29",
-        "btc_index": "100",
-        "usd_index": "100",
-        "divergence_pct": "0"
-      },
-      {
-        "date": "2026-10-30",
-        "source": "Binance",
-        "btc_brl": "419790.00000000",
-        "fx": "5.4212",
-        "sats_usd": "1291.41",
-        "base_date": "2026-10-29",
-        "btc_index": "100.2809270592956757299086987",
-        "usd_index": "100.8707948794284013099136648",
-        "divergence_pct": "-0.5847756239432819960854958000"
-      },
       {
         "date": "2026-11-03",
         "source": "Binance",
         "btc_brl": "420634.00000000",
         "fx": "5.4935",
         "sats_usd": "1306.00",
-        "base_date": "2026-10-29",
-        "btc_index": "100.4825447787221640938907920",
-        "usd_index": "102.2160613277761238463828520",
-        "divergence_pct": "-1.695933619957331627158155510"
+        "base_date": "2026-11-03",
+        "btc_index": "100",
+        "usd_index": "100",
+        "divergence_pct": "0"
       },
       {
         "date": "2026-11-04",
@@ -3837,10 +3740,10 @@
         "btc_brl": "441375.00000000",
         "fx": "5.4778",
         "sats_usd": "1241.08",
-        "base_date": "2026-10-29",
-        "btc_index": "105.4372285685619687826971864",
-        "usd_index": "101.9239356951473652872878833",
-        "divergence_pct": "3.446975285494075180862345900"
+        "base_date": "2026-11-03",
+        "btc_index": "104.9308900374197045412401280",
+        "usd_index": "99.71420770000910166560480568",
+        "divergence_pct": "5.231633944387372101446318400"
       },
       {
         "date": "2026-11-05",
@@ -3848,10 +3751,10 @@
         "btc_brl": "420975.00000000",
         "fx": "5.4621",
         "sats_usd": "1297.49",
-        "base_date": "2026-10-29",
-        "btc_index": "100.5640040705757571414238415",
-        "usd_index": "101.6318100625186067281929146",
-        "divergence_pct": "-1.050661196810320356480420800"
+        "base_date": "2026-11-03",
+        "btc_index": "100.0810681019603741019508646",
+        "usd_index": "99.42841540001820333120961136",
+        "divergence_pct": "0.656404609604239235654249200"
       },
       {
         "date": "2026-11-06",
@@ -3859,10 +3762,10 @@
         "btc_brl": "421607.00000000",
         "fx": "5.5013",
         "sats_usd": "1304.84",
-        "base_date": "2026-10-29",
-        "btc_index": "100.7149784765918005608985844",
-        "usd_index": "102.3611938076808573980351295",
-        "divergence_pct": "-1.608241629324891764765900420"
+        "base_date": "2026-11-03",
+        "btc_index": "100.2313174874118592410504144",
+        "usd_index": "100.1419859834349685992536634",
+        "divergence_pct": "0.089204845599594412358979100"
       },
       {
         "date": "2026-11-09",
@@ -3870,10 +3773,10 @@
         "btc_brl": "413810.00000000",
         "fx": "5.5146",
         "sats_usd": "1332.64",
-        "base_date": "2026-10-29",
-        "btc_index": "98.85240340743501172918249270",
-        "usd_index": "102.6086632926466210181601667",
-        "divergence_pct": "-3.660762907025219048105322440"
+        "base_date": "2026-11-03",
+        "btc_index": "98.37768701531497691579853269",
+        "usd_index": "100.3840902885227996723400382",
+        "divergence_pct": "-1.998726359367347461839618560"
       },
       {
         "date": "2026-11-10",
@@ -3881,10 +3784,10 @@
         "btc_brl": "411448.00000000",
         "fx": "5.5840",
         "sats_usd": "1357.16",
-        "base_date": "2026-10-29",
-        "btc_index": "98.28816045330543173424682404",
-        "usd_index": "103.8999702292348913367073534",
-        "divergence_pct": "-5.401165913279958396752125530"
+        "base_date": "2026-11-03",
+        "btc_index": "97.81615371082698973454356994",
+        "usd_index": "101.6474014744698279785200692",
+        "divergence_pct": "-3.769154654292967745932109360"
       },
       {
         "date": "2026-11-11",
@@ -3892,10 +3795,10 @@
         "btc_brl": "413262.00000000",
         "fx": "5.5606",
         "sats_usd": "1345.54",
-        "base_date": "2026-10-29",
-        "btc_index": "98.72149521994008800470122834",
-        "usd_index": "103.4645727895206906817505210",
-        "divergence_pct": "-4.584252794654172396420119860"
+        "base_date": "2026-11-03",
+        "btc_index": "98.24740748489185372556664464",
+        "usd_index": "101.2214435241649221807590789",
+        "divergence_pct": "-2.938148218132324130237678960"
       },
       {
         "date": "2026-11-12",
@@ -3903,10 +3806,10 @@
         "btc_brl": "398176.00000000",
         "fx": "5.6143",
         "sats_usd": "1410.00",
-        "base_date": "2026-10-29",
-        "btc_index": "95.11769792696851992527722436",
-        "usd_index": "104.4637540934802024412027389",
-        "divergence_pct": "-8.946697586751756499223426850"
+        "base_date": "2026-11-03",
+        "btc_index": "94.66091661634580181345302567",
+        "usd_index": "102.1989624101210521525439155",
+        "divergence_pct": "-7.375853546854342970235969450"
       },
       {
         "date": "2026-11-13",
@@ -3914,10 +3817,10 @@
         "btc_brl": "386772.00000000",
         "fx": "5.6518",
         "sats_usd": "1461.27",
-        "base_date": "2026-10-29",
-        "btc_index": "92.39346987917269847640069372",
-        "usd_index": "105.1615064007144983626079190",
-        "divergence_pct": "-12.14135947510072000219967295"
+        "base_date": "2026-11-03",
+        "btc_index": "91.94977105987628199337191002",
+        "usd_index": "102.8815873304814781104942204",
+        "divergence_pct": "-10.62562947778931400074514528"
       },
       {
         "date": "2026-11-16",
@@ -3925,10 +3828,10 @@
         "btc_brl": "374533.00000000",
         "fx": "5.73240",
         "sats_usd": "1530.55",
-        "base_date": "2026-10-29",
-        "btc_index": "89.46977406393479434514851391",
-        "usd_index": "106.6612086930634117296814528",
-        "divergence_pct": "-16.11779468822636963077137443"
+        "base_date": "2026-11-03",
+        "btc_index": "89.04011563497006899109439560",
+        "usd_index": "104.3487758259761536361154091",
+        "divergence_pct": "-14.67066582221965075665043222"
       },
       {
         "date": "2026-11-17",
@@ -3936,10 +3839,10 @@
         "btc_brl": "372548.00000000",
         "fx": "5.78510",
         "sats_usd": "1552.85",
-        "base_date": "2026-10-29",
-        "btc_index": "88.99559020959643012417167128",
-        "usd_index": "107.6417832688300089312295326",
-        "divergence_pct": "-17.32244904626453232280371469"
+        "base_date": "2026-11-03",
+        "btc_index": "88.56820894174032531844786679",
+        "usd_index": "105.3080913807226722490215709",
+        "divergence_pct": "-15.89610277757506747733084019"
       },
       {
         "date": "2026-11-18",
@@ -3947,10 +3850,10 @@
         "btc_brl": "370347.00000000",
         "fx": "5.81020",
         "sats_usd": "1568.85",
-        "base_date": "2026-10-29",
-        "btc_index": "88.46980750763232954464016970",
-        "usd_index": "108.1088121464721643346233998",
-        "divergence_pct": "-18.16596098774238547645276787"
+        "base_date": "2026-11-03",
+        "btc_index": "88.04495119272336520585592225",
+        "usd_index": "105.7649949940839173568763084",
+        "divergence_pct": "-16.75416691727895653189743749"
       },
       {
         "date": "2026-11-19",
@@ -3958,10 +3861,10 @@
         "btc_brl": "372038.00000000",
         "fx": "5.88890",
         "sats_usd": "1582.88",
-        "base_date": "2026-10-29",
-        "btc_index": "88.87375959714677483313983765",
-        "usd_index": "109.5731616552545400416790712",
-        "divergence_pct": "-18.89094167350343414504801521"
+        "base_date": "2026-11-03",
+        "btc_index": "88.44696339335384205746563521",
+        "usd_index": "107.1975971602803313006280149",
+        "divergence_pct": "-17.49165490984915156605011680"
       },
       {
         "date": "2026-11-23",
@@ -3969,10 +3872,10 @@
         "btc_brl": "357354.00000000",
         "fx": "5.97080",
         "sats_usd": "1670.84",
-        "base_date": "2026-10-29",
-        "btc_index": "85.36599349281199386547033783",
-        "usd_index": "111.0970526942542423340279845",
-        "divergence_pct": "-23.16088372952221145732836744"
+        "base_date": "2026-11-03",
+        "btc_index": "84.95604254530066518636153996",
+        "usd_index": "108.6884499863475015927914808",
+        "divergence_pct": "-21.83526165294278753244504590"
       },
       {
         "date": "2026-11-24",
@@ -3980,10 +3883,10 @@
         "btc_brl": "350456.00000000",
         "fx": "5.85730",
         "sats_usd": "1671.34",
-        "base_date": "2026-10-29",
-        "btc_index": "83.71817473854195034088683131",
-        "usd_index": "108.9851890443584400119083060",
-        "divergence_pct": "-23.18389730510305807930920623"
+        "base_date": "2026-11-03",
+        "btc_index": "83.31613706928113276625284689",
+        "usd_index": "106.6223718940566123600618913",
+        "divergence_pct": "-21.85867225682551638956344826"
       },
       {
         "date": "2026-11-25",
@@ -3991,10 +3894,10 @@
         "btc_brl": "354948.00000000",
         "fx": "5.88250",
         "sats_usd": "1657.29",
-        "base_date": "2026-10-29",
-        "btc_index": "84.79123966231420831601427568",
-        "usd_index": "109.4540785948198868710925871",
-        "divergence_pct": "-22.53259015025219189569279675"
+        "base_date": "2026-11-03",
+        "btc_index": "84.38404884055972650808065920",
+        "usd_index": "107.0810958405388186038044962",
+        "divergence_pct": "-21.19612880482535357889654035"
       },
       {
         "date": "2026-11-26",
@@ -4002,38 +3905,36 @@
         "btc_brl": "344024.00000000",
         "fx": "5.74460",
         "sats_usd": "1669.83",
-        "base_date": "2026-10-29",
-        "btc_index": "82.18167572035335655281476491",
-        "usd_index": "106.8882107770169693361119381",
-        "divergence_pct": "-23.11436862593268818412984848"
+        "base_date": "2026-11-03",
+        "btc_index": "81.78701674139513211010046739",
+        "usd_index": "104.5708564667334122144352416",
+        "divergence_pct": "-21.78794407463458582898079626"
+      },
+      {
+        "date": "2026-11-27",
+        "source": "Binance",
+        "btc_brl": "337057.00000000",
+        "fx": "5.54300",
+        "sats_usd": "1644.53",
+        "base_date": "2026-11-03",
+        "btc_index": "80.13070745588801666056476652",
+        "usd_index": "100.9010648948757622644944025",
+        "divergence_pct": "-20.58487436245339716312239856"
+      },
+      {
+        "date": "2026-11-30",
+        "source": "Binance",
+        "btc_brl": "337695.00000000",
+        "fx": "5.55010",
+        "sats_usd": "1643.52",
+        "base_date": "2026-11-03",
+        "btc_index": "80.28238325955581336744057779",
+        "usd_index": "101.0303085464640029125329935",
+        "divergence_pct": "-20.53633764502083552836258549"
       }
     ],
     "soy": {
       "Paranaguá": [
-        {
-          "date": "2026-10-29",
-          "source": "Binance",
-          "sats_sc": "37810.49",
-          "usd_bu": "13.35864202617465243473698062",
-          "premium_sats": "3963.08",
-          "premium_condition": "embarque nov/26; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "100",
-          "usd_index": "100",
-          "premium_index": "100"
-        },
-        {
-          "date": "2026-10-30",
-          "source": "Binance",
-          "sats_sc": "37847.50",
-          "usd_bu": "13.29352199718409869890403138",
-          "premium_sats": "3985.33",
-          "premium_condition": "embarque nov/26; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "100.0978828891135766820266016",
-          "usd_index": "99.51252508403953881783962519",
-          "premium_index": "100.5614320175217255266106160"
-        },
         {
           "date": "2026-11-03",
           "source": "Binance",
@@ -4041,10 +3942,10 @@
           "usd_bu": "13.15159344951464307769738887",
           "premium_sats": "4607.33",
           "premium_condition": "embarque nov/26; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "100.1485302094736143329536327",
-          "usd_index": "98.45007766317622276001097540",
-          "premium_index": "116.2562956084661424952309820"
+          "base_date": "2026-11-03",
+          "sats_index": "100",
+          "usd_index": "100",
+          "premium_index": "100"
         },
         {
           "date": "2026-11-04",
@@ -4053,10 +3954,10 @@
           "usd_bu": "13.09737312158807033444477877",
           "premium_sats": "4377.23",
           "premium_condition": "embarque nov/26; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "94.77724303493554301993970456",
-          "usd_index": "98.04419562950592504827974143",
-          "premium_index": "110.4502053958032641279005218"
+          "base_date": "2026-11-03",
+          "sats_index": "94.63667897741152174802893839",
+          "usd_index": "99.58772807162333828380547537",
+          "premium_index": "95.00578426116644564205298948"
         },
         {
           "date": "2026-11-05",
@@ -4065,10 +3966,10 @@
           "usd_bu": "13.16491531331025832020110817",
           "premium_sats": "4577.47",
           "premium_condition": "embarque nov/26; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "99.59622316452391915576867689",
-          "usd_index": "98.54980234903510461782649044",
-          "premium_index": "115.5028412245021548896312969"
+          "base_date": "2026-11-03",
+          "sats_index": "99.44851208121130335004548858",
+          "usd_index": "100.1012946746472525975097234",
+          "premium_index": "99.35190229482151267653934057"
         },
         {
           "date": "2026-11-06",
@@ -4077,10 +3978,10 @@
           "usd_bu": "13.07028302469191019827125791",
           "premium_sats": "4603.81",
           "premium_condition": "embarque nov/26; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "99.44065787034233092456617198",
-          "usd_index": "97.84140483053788361581969177",
-          "premium_index": "116.1674758016492223220323587"
+          "base_date": "2026-11-03",
+          "sats_index": "99.29317750579995853871414556",
+          "usd_index": "99.38174469021673092875549990",
+          "premium_index": "99.92360000260454536575413526"
         },
         {
           "date": "2026-11-09",
@@ -4089,10 +3990,10 @@
           "usd_bu": "13.04698569156079671126785059",
           "premium_sats": "4700.22",
           "premium_condition": "embarque nov/26; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "101.3782154105910819986728551",
-          "usd_index": "97.66700586778803849942351209",
-          "premium_index": "118.6001796582456069521685154"
+          "base_date": "2026-11-03",
+          "sats_index": "101.2278614559249365866798357",
+          "usd_index": "99.20460012427082062222371831",
+          "premium_index": "102.0161351585408468679256750"
         },
         {
           "date": "2026-11-10",
@@ -4101,10 +4002,10 @@
           "usd_bu": "12.98637149560811589748529910",
           "premium_sats": "4787.97",
           "premium_condition": "embarque nov/26; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "102.7637039350719866365127773",
-          "usd_index": "97.21326067547047667873769088",
-          "premium_index": "120.8143666037526368380148773"
+          "base_date": "2026-11-03",
+          "sats_index": "102.6112951634221669991932215",
+          "usd_index": "98.74371151647312620258210650",
+          "premium_index": "103.9207089572485582756173315"
         },
         {
           "date": "2026-11-11",
@@ -4113,10 +4014,10 @@
           "usd_bu": "13.08506970517047883514030965",
           "premium_sats": "4745.17",
           "premium_condition": "embarque nov/26; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "102.6582041121392502451039381",
-          "usd_index": "97.95209482769175535543218798",
-          "premium_index": "119.7343984981378120048043441"
+          "base_date": "2026-11-03",
+          "sats_index": "102.5059518071970982381594358",
+          "usd_index": "99.49417730559015046181362147",
+          "premium_index": "102.9917544434629167001278398"
         },
         {
           "date": "2026-11-12",
@@ -4125,10 +4026,10 @@
           "usd_bu": "13.11341843693758439068691418",
           "premium_sats": "4972.68",
           "premium_condition": "embarque nov/26; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "107.8097110087703174436512195",
-          "usd_index": "98.16430750403684810580923381",
-          "premium_index": "125.4751355006711951310596809"
+          "base_date": "2026-11-03",
+          "sats_index": "107.6498185078426530997592869",
+          "usd_index": "99.70973089516793474022660774",
+          "premium_index": "107.9297554114856109720814441"
         },
         {
           "date": "2026-11-13",
@@ -4137,10 +4038,10 @@
           "usd_bu": "13.20136906349629756806120675",
           "premium_sats": "5155.49",
           "premium_condition": "embarque nov/26; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "112.4791823644708122005295356",
-          "usd_index": "98.82268749794928697697494963",
-          "premium_index": "130.0879618882283476487984093"
+          "base_date": "2026-11-03",
+          "sats_index": "112.3123645741041259261117633",
+          "usd_index": "100.3784759175588069096595886",
+          "premium_index": "111.8975632307648898602878457"
         },
         {
           "date": "2026-11-16",
@@ -4149,9 +4050,9 @@
           "usd_bu": "13.14077427778534040270305773",
           "premium_sats": "5398.72",
           "premium_condition": "embarque novembro/2026; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "117.2704982135909902251994089",
-          "usd_index": "98.36908760664125603817198447",
+          "base_date": "2026-11-03",
+          "sats_index": "117.0965744263091665093162453",
+          "usd_index": "99.91773489827803372099995999",
           "premium_index": "100"
         },
         {
@@ -4161,9 +4062,9 @@
           "usd_bu": "13.12770061482241539805432040",
           "premium_sats": "5478.49",
           "premium_condition": "embarque novembro/2026; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "118.8608240728961724643081854",
-          "usd_index": "98.27122090030008202950695447",
+          "base_date": "2026-11-03",
+          "sats_index": "118.6845416745341877351178412",
+          "usd_index": "99.81832745374964856503971415",
           "premium_index": "101.4775724616205322743168751"
         },
         {
@@ -4173,9 +4074,9 @@
           "usd_bu": "13.11080396726813733904941986",
           "premium_sats": "5532.65",
           "premium_condition": "embarque novembro/2026; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "119.9314264374780649497004667",
-          "usd_index": "98.14473613095622873778562389",
+          "base_date": "2026-11-03",
+          "sats_index": "119.7535562295581996294892735",
+          "usd_index": "99.68985140543550586776150656",
           "premium_index": "102.4807732203188904036512358"
         },
         {
@@ -4185,9 +4086,9 @@
           "usd_bu": "12.99335833393300299612917049",
           "premium_sats": "5582.76",
           "premium_condition": "embarque novembro/2026; base CBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "119.9194720830118837391422328",
-          "usd_index": "97.26556268574365586295781078",
+          "base_date": "2026-11-03",
+          "sats_index": "119.7416196045860935678228732",
+          "usd_index": "98.79683692938759662755523869",
           "premium_index": "103.4089561970244798767115168"
         },
         {
@@ -4197,9 +4098,9 @@
           "usd_bu": "12.97086711278909404655480590",
           "premium_sats": "5893.32",
           "premium_condition": "embarque novembro2026;baseCBOT não confirmada",
-          "base_date": "2026-10-29",
-          "sats_index": "126.3642708676877765932152691",
-          "usd_index": "97.09719810871673870540276889",
+          "base_date": "2026-11-03",
+          "sats_index": "126.1768601130546272247478982",
+          "usd_index": "98.62582174989435443349834077",
           "premium_index": "100"
         }
       ],
@@ -4287,143 +4188,25 @@
           "sats_index": "130.4509831325904386027126366",
           "usd_index": "101.8478194867889979109730046",
           "premium_index": "115.9421524248034129367940339"
+        },
+        {
+          "date": "2026-11-30",
+          "source": "Binance",
+          "sats_sc": "49506.21",
+          "usd_bu": "13.663403208772188",
+          "premium_sats": "3482.43",
+          "premium_condition": "spot Santos; embarque/base CBOT não confirmados",
+          "base_date": "2026-11-06",
+          "sats_index": "129.0875463613872745553687425",
+          "usd_index": "102.4892736652902291547530471",
+          "premium_index": "87.23806135971361792843955339"
         }
       ]
     },
-    "base_date": "2026-10-29",
+    "base_date": "2026-11-03",
     "method": "sats/sc = BRL/sc ÷ BTC/BRL × 100.000.000; sats/US$ = PTAX venda ÷ BTC/BRL × 100.000.000. Mesma data civil; horários podem diferir. Arredondamento HALF_UP a 0,01 sat apenas na apresentação. SOMA e residual fecham sobre parcelas apresentadas.",
     "confronto": {
       "rows": [
-        {
-          "from": "2026-10-29",
-          "to": "2026-10-30",
-          "days": 1,
-          "source": "Binance",
-          "btc_return_pct": "0.280927059295675729908698700",
-          "usd_return_pct": "0.870794879428401309913664800",
-          "spread_pp": "-0.589867820132725580004966100",
-          "btc_in_usd_return_pct": "-0.5847756239432819960854958000",
-          "leader": "Dólar",
-          "btc_brl_start": "418614.00000000",
-          "btc_brl_end": "419790.00000000",
-          "fx_start": "5.3744",
-          "fx_end": "5.4212",
-          "benchmark_brl": "1000",
-          "btc_value_brl": "1002.81",
-          "usd_value_brl": "1008.71",
-          "long_btc_short_usd_brl": "-5.90",
-          "difference_presented_brl": "-5.90",
-          "initial_by_port": {
-            "Paranaguá": {
-              "premium": "16.59",
-              "physical": "158.28"
-            },
-            "Santos": {
-              "premium": null,
-              "physical": null
-            }
-          },
-          "scenarios": {
-            "benchmark": {
-              "initial_brl": "1000",
-              "btc_quantity": "0.002388835538228535118271247498",
-              "usd_quantity": "186.0672819291455790413813635",
-              "btc_final_brl": "1002.81",
-              "usd_final_brl": "1008.71",
-              "difference_brl": "-5.90",
-              "direct_difference_brl": "-5.90"
-            },
-            "premium": {
-              "Paranaguá": {
-                "initial_brl": "16.59",
-                "btc_quantity": "0.00003963078157921139761211999599",
-                "usd_quantity": "3.086856207204525156296516820",
-                "btc_final_brl": "16.64",
-                "usd_final_brl": "16.73",
-                "difference_brl": "-0.09",
-                "direct_difference_brl": "-0.10"
-              },
-              "Santos": null
-            },
-            "physical": {
-              "Paranaguá": {
-                "initial_brl": "158.28",
-                "btc_quantity": "0.0003781048889908125385199730539",
-                "usd_quantity": "29.45072938374516225066984221",
-                "btc_final_brl": "158.72",
-                "usd_final_brl": "159.66",
-                "difference_brl": "-0.94",
-                "direct_difference_brl": "-0.93"
-              },
-              "Santos": null
-            }
-          }
-        },
-        {
-          "from": "2026-10-30",
-          "to": "2026-11-03",
-          "days": 4,
-          "source": "Binance",
-          "btc_return_pct": "0.201052907406083994378141500",
-          "usd_return_pct": "1.333653065741902161882977900",
-          "spread_pp": "-1.132600158335818167504836400",
-          "btc_in_usd_return_pct": "-1.117693998065010912838303280",
-          "leader": "Dólar",
-          "btc_brl_start": "419790.00000000",
-          "btc_brl_end": "420634.00000000",
-          "fx_start": "5.4212",
-          "fx_end": "5.4935",
-          "benchmark_brl": "1000",
-          "btc_value_brl": "1002.01",
-          "usd_value_brl": "1013.34",
-          "long_btc_short_usd_brl": "-11.33",
-          "difference_presented_brl": "-11.33",
-          "initial_by_port": {
-            "Paranaguá": {
-              "premium": "16.73",
-              "physical": "158.88"
-            },
-            "Santos": {
-              "premium": null,
-              "physical": null
-            }
-          },
-          "scenarios": {
-            "benchmark": {
-              "initial_brl": "1000",
-              "btc_quantity": "0.002382143452678720312537220991",
-              "usd_quantity": "184.4610049435549324872721907",
-              "btc_final_brl": "1002.01",
-              "usd_final_brl": "1013.34",
-              "difference_brl": "-11.33",
-              "direct_difference_brl": "-11.33"
-            },
-            "premium": {
-              "Paranaguá": {
-                "initial_brl": "16.73",
-                "btc_quantity": "0.00003985325996331499082874770719",
-                "usd_quantity": "3.086032612705674020512063750",
-                "btc_final_brl": "16.76",
-                "usd_final_brl": "16.95",
-                "difference_brl": "-0.19",
-                "direct_difference_brl": "-0.19"
-              },
-              "Santos": null
-            },
-            "physical": {
-              "Paranaguá": {
-                "initial_brl": "158.88",
-                "btc_quantity": "0.0003784749517615950832559136711",
-                "usd_quantity": "29.30716446543200767357780565",
-                "btc_final_brl": "159.20",
-                "usd_final_brl": "161.00",
-                "difference_brl": "-1.80",
-                "direct_difference_brl": "-1.80"
-              },
-              "Santos": null
-            }
-          }
-        },
         {
           "from": "2026-11-03",
           "to": "2026-11-04",
@@ -5533,6 +5316,104 @@
               "usd_final_brl": "976.56",
               "difference_brl": "-7.34",
               "direct_difference_brl": "-7.33"
+            },
+            "premium": {
+              "Paranaguá": null,
+              "Santos": null
+            },
+            "physical": {
+              "Paranaguá": null,
+              "Santos": null
+            }
+          }
+        },
+        {
+          "from": "2026-11-26",
+          "to": "2026-11-27",
+          "days": 1,
+          "source": "Binance",
+          "btc_return_pct": "-2.025149408180824593633002350",
+          "usd_return_pct": "-3.509382724645754273578665180",
+          "spread_pp": "1.484233316464929679945662830",
+          "btc_in_usd_return_pct": "1.538215174050953461918790300",
+          "leader": "Bitcoin",
+          "btc_brl_start": "344024.00000000",
+          "btc_brl_end": "337057.00000000",
+          "fx_start": "5.74460",
+          "fx_end": "5.54300",
+          "benchmark_brl": "1000",
+          "btc_value_brl": "979.75",
+          "usd_value_brl": "964.91",
+          "long_btc_short_usd_brl": "14.84",
+          "difference_presented_brl": "14.84",
+          "initial_by_port": {
+            "Paranaguá": {
+              "premium": null,
+              "physical": null
+            },
+            "Santos": {
+              "premium": null,
+              "physical": null
+            }
+          },
+          "scenarios": {
+            "benchmark": {
+              "initial_brl": "1000",
+              "btc_quantity": "0.002906773946003767179034020882",
+              "usd_quantity": "174.0765240399679699195766459",
+              "btc_final_brl": "979.75",
+              "usd_final_brl": "964.91",
+              "difference_brl": "14.84",
+              "direct_difference_brl": "14.84"
+            },
+            "premium": {
+              "Paranaguá": null,
+              "Santos": null
+            },
+            "physical": {
+              "Paranaguá": null,
+              "Santos": null
+            }
+          }
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-30",
+          "days": 3,
+          "source": "Binance",
+          "btc_return_pct": "0.189285491771421450971200700",
+          "usd_return_pct": "0.128089482229839437127909100",
+          "spread_pp": "0.061196009541582013843291600",
+          "btc_in_usd_return_pct": "0.061117724165148214038191300",
+          "leader": "Bitcoin",
+          "btc_brl_start": "337057.00000000",
+          "btc_brl_end": "337695.00000000",
+          "fx_start": "5.54300",
+          "fx_end": "5.55010",
+          "benchmark_brl": "1000",
+          "btc_value_brl": "1001.89",
+          "usd_value_brl": "1001.28",
+          "long_btc_short_usd_brl": "0.61",
+          "difference_presented_brl": "0.61",
+          "initial_by_port": {
+            "Paranaguá": {
+              "premium": null,
+              "physical": null
+            },
+            "Santos": {
+              "premium": null,
+              "physical": null
+            }
+          },
+          "scenarios": {
+            "benchmark": {
+              "initial_brl": "1000",
+              "btc_quantity": "0.002966857237796574466633240075",
+              "usd_quantity": "180.4077214504780804618437669",
+              "btc_final_brl": "1001.89",
+              "usd_final_brl": "1001.28",
+              "difference_brl": "0.61",
+              "direct_difference_brl": "0.61"
             },
             "premium": {
               "Paranaguá": null,
