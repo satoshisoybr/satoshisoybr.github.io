@@ -1,6 +1,6 @@
 {
   "edition": "2026-12-16",
-  "cutoff": "2026-12-16T04:14:23.380370-03:00",
+  "cutoff": "2026-12-16T19:26:33.764352-03:00",
   "window_start": "2026-11-17",
   "window_end": "2026-12-16",
   "rows": {
@@ -841,7 +841,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-07",
             "published_at": "2026-12-07 13:08:17.76025 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961339-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348168-03:00"
           }
         },
         "fx": "5.67060",
@@ -880,7 +880,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-08",
             "published_at": "2026-12-08 13:05:25.166955 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961413-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348224-03:00"
           }
         },
         "fx": "5.77260",
@@ -919,7 +919,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-09",
             "published_at": "2026-12-09 13:04:38.045005 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961423-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348235-03:00"
           }
         },
         "fx": "5.68530",
@@ -958,7 +958,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-10",
             "published_at": "2026-12-10 13:06:31.34112 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961432-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348244-03:00"
           }
         },
         "fx": "5.73440",
@@ -997,7 +997,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-11",
             "published_at": "2026-12-11 13:09:20.232493 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961441-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348253-03:00"
           }
         },
         "fx": "5.74070",
@@ -1096,7 +1096,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-14",
             "published_at": "2026-12-14 13:02:24.838967 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961449-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348262-03:00"
           }
         },
         "fx": "5.76860",
@@ -1135,7 +1135,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-15",
             "published_at": "2026-12-15 13:07:31.17371 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961458-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348271-03:00"
           }
         },
         "fx": "5.78680",
@@ -1169,6 +1169,15 @@
       {
         "date": "2026-12-16",
         "port": "Paranaguá",
+        "sources": {
+          "fx": {
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "date": "2026-12-16",
+            "published_at": "2026-12-16 13:10:05.138644 Brasília",
+            "consulted_at": "2026-12-16T19:26:33.348295-03:00"
+          }
+        },
+        "fx": "5.76910",
         "chicago_brl": null,
         "premium_brl": null,
         "sum": null,
@@ -2031,7 +2040,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-07",
             "published_at": "2026-12-07 13:08:17.76025 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961339-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348168-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -2091,7 +2100,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-08",
             "published_at": "2026-12-08 13:05:25.166955 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961413-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348224-03:00"
           }
         },
         "fx": "5.77260",
@@ -2130,7 +2139,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-09",
             "published_at": "2026-12-09 13:04:38.045005 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961423-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348235-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -2190,7 +2199,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-10",
             "published_at": "2026-12-10 13:06:31.34112 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961432-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348244-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -2250,7 +2259,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-11",
             "published_at": "2026-12-11 13:09:20.232493 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961441-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348253-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -2370,7 +2379,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-14",
             "published_at": "2026-12-14 13:02:24.838967 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961449-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348262-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -2430,7 +2439,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
             "date": "2026-12-15",
             "published_at": "2026-12-15 13:07:31.17371 Brasília",
-            "consulted_at": "2026-12-16T04:14:06.961458-03:00"
+            "consulted_at": "2026-12-16T19:26:33.348271-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -2485,6 +2494,15 @@
       {
         "date": "2026-12-16",
         "port": "Santos",
+        "sources": {
+          "fx": {
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "date": "2026-12-16",
+            "published_at": "2026-12-16 13:10:05.138644 Brasília",
+            "consulted_at": "2026-12-16T19:26:33.348295-03:00"
+          }
+        },
+        "fx": "5.76910",
         "chicago_brl": null,
         "premium_brl": null,
         "sum": null,
@@ -2576,7 +2594,7 @@
           "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
           "date": "2026-12-15",
           "published_at": "2026-12-15 13:07:31.17371 Brasília",
-          "consulted_at": "2026-12-16T04:14:06.961458-03:00"
+          "consulted_at": "2026-12-16T19:26:33.348271-03:00"
         },
         "physical_usd_raw": {
           "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -2814,7 +2832,8 @@
     }
   ],
   "warnings": [
-    "fetch_agricultural: HTTPError; captura anterior preservada"
+    "fetch_agricultural: HTTPError; captura anterior preservada",
+    "fetch_santos: ValueError; captura anterior preservada"
   ],
   "news": [
     {
