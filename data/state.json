@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T19:26:33.764352-03:00",
+  "updated_at": "2026-12-17T16:28:11.090856-03:00",
   "markets": {
     "Paranaguá": [
       {
@@ -2020,10 +2020,10 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-07",
             "published_at": "2026-12-07 13:08:17.76025 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348168-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279238-03:00"
           }
         },
         "fx": "5.67060"
@@ -2033,10 +2033,10 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-08",
             "published_at": "2026-12-08 13:05:25.166955 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348224-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279312-03:00"
           }
         },
         "fx": "5.77260"
@@ -2046,10 +2046,10 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-09",
             "published_at": "2026-12-09 13:04:38.045005 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348235-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279328-03:00"
           }
         },
         "fx": "5.68530"
@@ -2059,10 +2059,10 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-10",
             "published_at": "2026-12-10 13:06:31.34112 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348244-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279342-03:00"
           }
         },
         "fx": "5.73440"
@@ -2072,10 +2072,10 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-11",
             "published_at": "2026-12-11 13:09:20.232493 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348253-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279355-03:00"
           }
         },
         "fx": "5.74070"
@@ -2085,10 +2085,10 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-14",
             "published_at": "2026-12-14 13:02:24.838967 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348262-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279368-03:00"
           }
         },
         "fx": "5.76860"
@@ -2098,10 +2098,10 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-15",
             "published_at": "2026-12-15 13:07:31.17371 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348271-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279381-03:00"
           }
         },
         "fx": "5.78680"
@@ -2111,13 +2111,26 @@
         "port": "Paranaguá",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-16",
             "published_at": "2026-12-16 13:10:05.138644 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348295-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279394-03:00"
           }
         },
         "fx": "5.76910"
+      },
+      {
+        "date": "2026-12-17",
+        "port": "Paranaguá",
+        "sources": {
+          "fx": {
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
+            "date": "2026-12-17",
+            "published_at": "2026-12-17 13:10:25.413193 Brasília",
+            "consulted_at": "2026-12-17T16:28:02.279406-03:00"
+          }
+        },
+        "fx": "5.72560"
       }
     ],
     "Santos": [
@@ -3661,10 +3674,10 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-07",
             "published_at": "2026-12-07 13:08:17.76025 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348168-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279238-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -3695,10 +3708,10 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-08",
             "published_at": "2026-12-08 13:05:25.166955 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348224-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279312-03:00"
           }
         },
         "fx": "5.77260"
@@ -3708,10 +3721,10 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-09",
             "published_at": "2026-12-09 13:04:38.045005 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348235-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279328-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -3742,10 +3755,10 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-10",
             "published_at": "2026-12-10 13:06:31.34112 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348244-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279342-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -3776,10 +3789,10 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-11",
             "published_at": "2026-12-11 13:09:20.232493 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348253-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279355-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -3810,10 +3823,10 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-14",
             "published_at": "2026-12-14 13:02:24.838967 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348262-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279368-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -3844,10 +3857,10 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-15",
             "published_at": "2026-12-15 13:07:31.17371 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348271-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279381-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -3878,13 +3891,47 @@
         "port": "Santos",
         "sources": {
           "fx": {
-            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-06-2026'&@f='12-16-2026'&$format=json",
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
             "date": "2026-12-16",
             "published_at": "2026-12-16 13:10:05.138644 Brasília",
-            "consulted_at": "2026-12-16T19:26:33.348295-03:00"
+            "consulted_at": "2026-12-17T16:28:02.279394-03:00"
+          },
+          "physical_usd_raw": {
+            "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
+            "date": "2026-12-16",
+            "published_at": "2026-12-17T16:00:06-03:00",
+            "consulted_at": "2026-12-17T16:28:02.739879-03:00"
+          },
+          "premium_condition": {
+            "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
+            "date": "2026-12-16",
+            "published_at": "2026-12-17T16:00:06-03:00",
+            "consulted_at": "2026-12-17T16:28:02.739944-03:00"
+          },
+          "premium": {
+            "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
+            "date": "2026-12-16",
+            "published_at": "2026-12-17T16:00:06-03:00",
+            "consulted_at": "2026-12-17T16:28:02.739944-03:00"
           }
         },
-        "fx": "5.76910"
+        "fx": "5.76910",
+        "physical_usd_raw": "13.5915",
+        "premium_condition": "spot Santos; embarque/base CBOT não confirmados",
+        "premium": "1.2475"
+      },
+      {
+        "date": "2026-12-17",
+        "port": "Santos",
+        "sources": {
+          "fx": {
+            "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-07-2026'&@f='12-17-2026'&$format=json",
+            "date": "2026-12-17",
+            "published_at": "2026-12-17 13:10:25.413193 Brasília",
+            "consulted_at": "2026-12-17T16:28:02.279406-03:00"
+          }
+        },
+        "fx": "5.72560"
       }
     ]
   },
@@ -7616,6 +7663,198 @@
       "publication_time": null,
       "consulted_at": "2026-12-16T04:14:22.143256-03:00",
       "archive_entry": "BVBG.086.01_BV000328202612150328000002028565920.xml"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SJCU27",
+      "family": "SJC",
+      "settlement": "26.1905",
+      "previous_settlement": "26.196",
+      "unit": "USD/sc 60kg",
+      "volume": null,
+      "number_of_trades": null,
+      "bid": "26",
+      "ask": null,
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261216.zip",
+      "publication_time": null,
+      "consulted_at": "2026-12-17T16:28:08.951909-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202612160328000002032302275.xml"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SJCH27",
+      "family": "SJC",
+      "settlement": "27.2211",
+      "previous_settlement": "27.2377",
+      "unit": "USD/sc 60kg",
+      "volume": "112",
+      "number_of_trades": "23",
+      "bid": "27.07",
+      "ask": "27.49",
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261216.zip",
+      "publication_time": null,
+      "consulted_at": "2026-12-17T16:28:09.241313-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202612160328000002032302275.xml"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SJCF27",
+      "family": "SJC",
+      "settlement": "27.381",
+      "previous_settlement": "27.3479",
+      "unit": "USD/sc 60kg",
+      "volume": "173",
+      "number_of_trades": "19",
+      "bid": "27.32",
+      "ask": "27.5",
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261216.zip",
+      "publication_time": null,
+      "consulted_at": "2026-12-17T16:28:09.250810-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202612160328000002032302275.xml"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SOYH27",
+      "family": "SOY",
+      "settlement": "440.4",
+      "previous_settlement": "438.4",
+      "unit": "USD/t",
+      "volume": null,
+      "number_of_trades": null,
+      "bid": null,
+      "ask": null,
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261216.zip",
+      "publication_time": null,
+      "consulted_at": "2026-12-17T16:28:09.312053-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202612160328000002032302275.xml"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SJCK28",
+      "family": "SJC",
+      "settlement": "26.5046",
+      "previous_settlement": "26.4605",
+      "unit": "USD/sc 60kg",
+      "volume": null,
+      "number_of_trades": null,
+      "bid": null,
+      "ask": null,
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261216.zip",
+      "publication_time": null,
+      "consulted_at": "2026-12-17T16:28:09.419387-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202612160328000002032302275.xml"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SJCN27",
+      "family": "SJC",
+      "settlement": "27.3424",
+      "previous_settlement": "27.3865",
+      "unit": "USD/sc 60kg",
+      "volume": null,
+      "number_of_trades": null,
+      "bid": "27.1",
+      "ask": null,
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261216.zip",
+      "publication_time": null,
+      "consulted_at": "2026-12-17T16:28:09.497500-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202612160328000002032302275.xml"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SJCX27",
+      "family": "SJC",
+      "settlement": "26.1574",
+      "previous_settlement": "26.1354",
+      "unit": "USD/sc 60kg",
+      "volume": null,
+      "number_of_trades": null,
+      "bid": null,
+      "ask": null,
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261216.zip",
+      "publication_time": null,
+      "consulted_at": "2026-12-17T16:28:09.613160-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202612160328000002032302275.xml"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SJCK27",
+      "family": "SJC",
+      "settlement": "27.2652",
+      "previous_settlement": "27.3093",
+      "unit": "USD/sc 60kg",
+      "volume": "134",
+      "number_of_trades": "13",
+      "bid": "27.23",
+      "ask": "27.31",
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261216.zip",
+      "publication_time": null,
+      "consulted_at": "2026-12-17T16:28:09.626992-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202612160328000002032302275.xml"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SOYK27",
+      "family": "SOY",
+      "settlement": "446.4",
+      "previous_settlement": "447",
+      "unit": "USD/t",
+      "volume": null,
+      "number_of_trades": null,
+      "bid": null,
+      "ask": null,
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261216.zip",
+      "publication_time": null,
+      "consulted_at": "2026-12-17T16:28:09.628104-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202612160328000002032302275.xml"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SOYX27",
+      "family": "SOY",
+      "settlement": "479.8",
+      "previous_settlement": "479.4",
+      "unit": "USD/t",
+      "volume": null,
+      "number_of_trades": null,
+      "bid": null,
+      "ask": null,
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261216.zip",
+      "publication_time": null,
+      "consulted_at": "2026-12-17T16:28:09.694459-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202612160328000002032302275.xml"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SJCF28",
+      "family": "SJC",
+      "settlement": "26.3999",
+      "previous_settlement": "26.3779",
+      "unit": "USD/sc 60kg",
+      "volume": null,
+      "number_of_trades": null,
+      "bid": null,
+      "ask": null,
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261216.zip",
+      "publication_time": null,
+      "consulted_at": "2026-12-17T16:28:09.731588-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202612160328000002032302275.xml"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "SJCQ27",
+      "family": "SJC",
+      "settlement": "26.8959",
+      "previous_settlement": "26.94",
+      "unit": "USD/sc 60kg",
+      "volume": null,
+      "number_of_trades": null,
+      "bid": null,
+      "ask": null,
+      "source_url": "https://www.b3.com.br/pesquisapregao/download?filelist=PR261216.zip",
+      "publication_time": null,
+      "consulted_at": "2026-12-17T16:28:09.757594-03:00",
+      "archive_entry": "BVBG.086.01_BV000328202612160328000002032302275.xml"
     }
   ],
   "options": [
@@ -7651,8 +7890,7 @@
     }
   ],
   "warnings": [
-    "fetch_agricultural: HTTPError; captura anterior preservada",
-    "fetch_santos: ValueError; captura anterior preservada"
+    "fetch_agricultural: HTTPError; captura anterior preservada"
   ],
   "revisions": [
     {
@@ -8712,14 +8950,32 @@
         "symbol": "BTCBRL",
         "interval": "1d"
       }
+    },
+    {
+      "date": "2026-12-16",
+      "price_brl": "258134.00000000",
+      "source_url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCBRL&interval=1d&timeZone=-3&startTime=1797390000000&endTime=1797476399999&limit=1000",
+      "observed_at": "2026-12-16T23:59:59.999000-03:00",
+      "consulted_at": "2026-12-17T16:28:10.385644-03:00",
+      "nature": "daily_close",
+      "method": "BTCBRL spot; fechamento do candle diário 00:00–23:59:59,999 Brasília (timeZone=-3), último negócio; não é ask, Bipa ou cotação simultânea à PTAX",
+      "source": "Binance",
+      "evidence": {
+        "response_sha256": "8313713209b3f3d0e09058eecfba38a4c63d3f960adcdec339153b43de80e4cb",
+        "open_time_ms": 1797390000000,
+        "close_time_ms": 1797476399999,
+        "close": "258134.00000000",
+        "symbol": "BTCBRL",
+        "interval": "1d"
+      }
     }
   ],
-  "last_attempt_at": "2026-12-16T19:26:33.764340-03:00",
+  "last_attempt_at": "2026-12-17T16:28:11.090844-03:00",
   "collection_results": [
     {
       "source": "fetch_ptax",
       "status": "ok",
-      "message": "BCB: 8 fechamentos consultados"
+      "message": "BCB: 9 fechamentos consultados"
     },
     {
       "source": "fetch_agricultural",
@@ -8728,18 +8984,18 @@
     },
     {
       "source": "fetch_santos",
-      "status": "failed",
-      "error_type": "ValueError"
+      "status": "ok",
+      "message": "Santos: captura publicada preservada com data dos itens"
     },
     {
       "source": "fetch_b3",
       "status": "ok",
-      "message": "B3: 0 ajustes novos; puts sem pesquisa automática de ask"
+      "message": "B3: 12 ajustes novos; puts sem pesquisa automática de ask"
     },
     {
       "source": "fetch_binance",
       "status": "ok",
-      "message": "Binance: sem novo fechamento diário"
+      "message": "Binance: 1 fechamentos BTCBRL consultados; dados públicos, sem chave de conta"
     }
   ]
 }
