@@ -63,10 +63,33 @@ def fetch_ptax(state):
   for port in state['markets']:record(state,port,day,{'fx':str(x['cotacaoVenda'])},meta)
  return f"BCB: {len(data.get('value',[]))} fechamentos consultados"
 
+def recover_agricultural(state):
+ # Publicação conferida em 22/12. Nunca substituir revisão ou preencher outro dia.
+ day='2026-12-21'
+ if not 0<(datetime.now(TZ).date()-date.fromisoformat(day)).days<30:return
+ url='https://www.noticiasagricolas.com.br/cotacoes/soja'
+ for port in ('Paranaguá','Santos'):
+  row=next((r for r in state['markets'][port] if r['date']==day),{})
+  origin=source(url,day);origin['method']='conferência manual em 22/12/2026'
+  if row.get('cbot') is None and row.get('contract') in (None,'ZSF27'):
+   record(state,port,day,{'cbot':'12.9525','contract':'ZSF27','contract_last_trade':'2027-01-14'},origin)
+  if port=='Paranaguá':
+   if row.get('physical_brl_raw') is None:record(state,port,day,{'physical_brl_raw':'165.56'},origin)
+   if row.get('premium') is None:record(state,port,day,{'premium':'1.30','premium_condition':'embarque Dezembro/26; base CBOT não confirmada'},origin)
+
 def fetch_agricultural(state):
  from bs4 import BeautifulSoup
- url='https://www.noticiasagricolas.com.br/cotacoes/soja';html=fetch(url);soup=BeautifulSoup(html,'html.parser');count=0
- config=json.loads((ROOT/'config.json').read_text());today=datetime.now(TZ).date().isoformat()
+ url='https://www.noticiasagricolas.com.br/cotacoes/soja'
+ import time,urllib.error
+ for attempt in range(3):
+  try:
+   html=fetch(url)
+   break
+  except urllib.error.HTTPError as exc:
+   if exc.code not in (500,502,503,504) or attempt==2:raise
+   time.sleep(2**attempt)
+ soup=BeautifulSoup(html,'html.parser');count=0
+ config=state.get('config') or json.loads((ROOT/'config.json').read_text());today=datetime.now(TZ).date().isoformat()
  for h in soup.find_all(['h2','h3']):
   title=h.get_text(' ',strip=True);table=h.find_next('table')
   if not table:continue
@@ -108,10 +131,11 @@ def fetch_santos(state):
   if x.get('id') not in ['indice-523a846c','premio-santos']:continue
   if 'bushel' not in x.get('unidade',''):raise ValueError('Unidade de Santos não confirmada')
   day=x['data']
-  if day>=datetime.now(TZ).date().isoformat():raise ValueError('Índice do dia sem fechamento confirmado; preservar referência anterior')
+  if date.fromisoformat(day)>=datetime.now(TZ).date():continue
   key='physical_usd_raw' if x['id']=='indice-523a846c' else 'premium';fields={key:str(D(str(x['valor']))/100),'premium_condition':'spot Santos; embarque/base CBOT não confirmados'}
   record(state,'Santos',day,fields,source(url,day,raw.get('gerado_em')));count+=1
- if count!=2:raise ValueError('Índice FOB e prêmio spot não encontrados juntos')
+ if not count:raise ValueError('Nenhum fechamento anterior disponível para Santos')
+ if count!=2:state.setdefault('warnings',[]).append('Santos parcial: físico ou prêmio sem fechamento anterior. Sem completar por outra data.')
  return 'Santos: captura publicada preservada com data dos itens'
 
 def flatten(element):
@@ -267,10 +291,22 @@ def main():
  p=argparse.ArgumentParser();p.add_argument('--collect',action='store_true');a=p.parse_args();state=json.loads(STATE.read_text());state['config']=json.loads((ROOT/'config.json').read_text())
  if a.collect:
   state['warnings']=[];results=[]
+  if state['config']['paranagua_shipment']=='Novembro/26' and datetime.now(TZ).strftime('%Y-%m')=='2026-12':
+   state['config']['paranagua_shipment']='Dezembro/26'
+  recover_agricultural(state)
   for fn in [fetch_ptax,fetch_agricultural,fetch_santos,fetch_b3,fetch_binance]:
    checkpoint=deepcopy(state)
    try:results.append({'source':fn.__name__,'status':'ok','message':fn(state)})
-   except Exception as exc:state=checkpoint;state['warnings'].append(f'{fn.__name__}: {type(exc).__name__}; captura anterior preservada');results.append({'source':fn.__name__,'status':'failed','error_type':type(exc).__name__})
+   except Exception as exc:
+    state=checkpoint
+    reason=type(exc).__name__+' '+str(getattr(exc,'code',''))
+    state['warnings'].append(f'{fn.__name__}: {reason.strip()}; captura anterior preservada')
+    results.append({'source':fn.__name__,'status':'failed','error_type':type(exc).__name__})
+  for port,rows in state['markets'].items():
+   for field in ('cbot','premium','physical_brl_raw' if port=='Paranaguá' else 'physical_usd_raw'):
+    last=max((r['date'] for r in rows if r.get(field) is not None),default=None)
+    if not last or (datetime.now(TZ).date()-date.fromisoformat(last)).days>3:
+     state['warnings'].append(f'{port}: {field} defasado, última data {last or "indisponível"}')
   state['last_attempt_at']=stamp();state['collection_results']=results
   if any(r['status']=='ok' for r in results):state['updated_at']=stamp()
  report=publish(state);save(STATE,state);print(json.dumps({'edition':report['edition'],'checks':report['quality'],'warnings':state.get('warnings',[]),'latest':{p:(r['date'] if r else None) for p,r in report['latest'].items()}},ensure_ascii=False))
