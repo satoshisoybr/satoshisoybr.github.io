@@ -207,6 +207,30 @@ def fetch_binance(state,captured=None):
  state['bitcoin_binance']=[existing[d] for d in sorted(existing)]
  return f'Binance: {len(found)} fechamentos BTCBRL consultados; dados públicos, sem chave de conta'
 
+def fetch_mercado_bitcoin(state):
+ """Fechamentos BTC-BRL UTC independentes; comparação, nunca substituição histórica."""
+ from urllib.parse import urlencode
+ from datetime import timezone
+ now=datetime.now(timezone.utc)
+ # The provider documents the bucket start in UTC; 1d closes at 23:59:59 UTC.
+ url='https://api.mercadobitcoin.net/api/v4/candles?'+urlencode({'symbol':'BTC-BRL','resolution':'1d','to':int(now.timestamp()),'countback':36})
+ raw=fetch(url); data=json.loads(raw)
+ times=data.get('t'); closes=data.get('c')
+ if not isinstance(times,list) or not isinstance(closes,list) or len(times)!=len(closes):raise ValueError('Candles Mercado Bitcoin incompletos')
+ prior={r['date']:r for r in state.get('bitcoin_mercado_bitcoin',[])}; count=0
+ for t,price in zip(times,closes):
+  start=datetime.fromtimestamp(int(t),timezone.utc)
+  if start.hour or start.minute or start.second:raise ValueError('Candle diário MB não está alinhado a UTC')
+  end=start+timedelta(days=1)
+  if end>now:continue
+  value=D(str(price))
+  if not value.is_finite() or value<=0:raise ValueError('Preço MB inválido')
+  day=start.date().isoformat()
+  if day not in prior:
+   prior[day]={'date':day,'price_brl':str(value),'source':'Mercado Bitcoin','source_url':url,'observed_at':(end-timedelta(seconds=1)).isoformat(),'consulted_at':now.isoformat(),'nature':'daily_close','method':'BTC-BRL; candle 00:00–23:59:59 UTC; horário distinto do fechamento Brasília da Binance','evidence':{'response_sha256':hashlib.sha256(raw).hexdigest(),'open_time_utc':int(t),'close':str(price)}}; count+=1
+ state['bitcoin_mercado_bitcoin']=[prior[d] for d in sorted(prior)]
+ return f'Mercado Bitcoin: {count} fechamentos independentes BTC-BRL UTC'
+
 def build(state,today=None):
  today=today or datetime.now(TZ).date();start=today-timedelta(days=29);rows={};latest={};checks=0
  for port,raw in state['markets'].items():
@@ -247,7 +271,9 @@ def build(state,today=None):
  report['freight']=json.loads((ROOT/'data/freight.json').read_text())
  from freight import groups
  report['freight']['groups']=groups(report['freight']['routes'])
- return enrich(report,json.loads((ROOT/'data/bipa_prices.json').read_text()),state.get('bitcoin_binance',[]))
+ report=enrich(report,json.loads((ROOT/'data/bipa_prices.json').read_text()),state.get('bitcoin_binance',[]))
+ report['bitcoin']['crosscheck']=[r for r in state.get('bitcoin_mercado_bitcoin',[]) if report['window_start']<=r['date']<=report['window_end']]
+ return report
 
 def fmt(x,n=2):return 'N/D' if x is None else f'{D(str(x)):,.{n}f}'.replace(',','|').replace('.',',').replace('|','.')
 def pdf_report(report):
@@ -294,7 +320,7 @@ def main():
   if state['config']['paranagua_shipment']=='Novembro/26' and datetime.now(TZ).strftime('%Y-%m')=='2026-12':
    state['config']['paranagua_shipment']='Dezembro/26'
   recover_agricultural(state)
-  for fn in [fetch_ptax,fetch_agricultural,fetch_santos,fetch_b3,fetch_binance]:
+  for fn in [fetch_ptax,fetch_agricultural,fetch_santos,fetch_b3,fetch_binance,fetch_mercado_bitcoin]:
    checkpoint=deepcopy(state)
    try:results.append({'source':fn.__name__,'status':'ok','message':fn(state)})
    except Exception as exc:
@@ -311,3 +337,4 @@ def main():
   if any(r['status']=='ok' for r in results):state['updated_at']=stamp()
  report=publish(state);save(STATE,state);print(json.dumps({'edition':report['edition'],'checks':report['quality'],'warnings':state.get('warnings',[]),'latest':{p:(r['date'] if r else None) for p,r in report['latest'].items()}},ensure_ascii=False))
 if __name__=='__main__':main()
+

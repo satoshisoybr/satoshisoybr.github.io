@@ -64,8 +64,16 @@ function renderBitcoin(){
  $('comparison-status').textContent=rs.length>=2?'Base '+date(b.base_date)+' · '+rs.length+' datas comuns · '+[...new Set(rs.map(r=>r.source))].join(' / ')+' · Último descolamento '+fmt(last.divergence_pct)+'% em '+date(last.date)+'.':'Histórico BTC não disponível para comparar. Dólar e bitcoin não foram considerados iguais nem independentes.';
  graph('btc-chart',b.observations,[{key:'price_brl',label:'BTC/BRL · fonte por data',color:'#a45c14'}],'Bitcoin em reais, referência de fonte identificada');
  graph('comparison-chart',rs,[{key:'btc_index',label:'Bitcoin · base 100',color:'#a45c14'},{key:'usd_index',label:'Dólar PTAX · base 100',color:'#2f6b4a'}],'Bitcoin e dólar, base 100');
- graph('premium-chart',b.soy[port]||[],[{key:'premium_index',label:port+' · prêmio em sats · base 100',color:'#70408a'}],'Prêmio de exportação em satoshis, base 100');
- graph('soy-chart',b.soy[port]||[],[{key:'sats_index',label:port+' · soja em sats · base 100',color:'#a45c14'},{key:'usd_index',label:port+' · soja em USD · base 100',color:'#2f6b4a'}],'Soja em satoshis e dólar, base 100');
+ const available=p=>(b.soy[p]||[]).filter(r=>r.sats_index!=null&&r.usd_index!=null).length;
+ const alternate=port==='Santos'?'Paranaguá':'Santos';
+ const graphPort=available(port)>=2?port:(available(alternate)>=2?alternate:port);
+ const soy=b.soy[graphPort]||[];
+ $('soy-chart-status').textContent=graphPort!==port?`${port}: ${available(port)} observação(ões) compatível(is). Mostrando ${graphPort}: ${available(graphPort)} observações; selecione a praça em Histórico.`:`${graphPort}: ${available(graphPort)} observação(ões) compatível(is). Base: ${soy.length?date(soy[0].date):'indisponível'}.`;
+ graph('soy-chart',soy,[{key:'sats_index',label:graphPort+' · soja em sats · base 100',color:'#a45c14'},{key:'usd_index',label:graphPort+' · soja em USD · base 100',color:'#2f6b4a'}],'Soja em satoshis e dólar, base 100');
+ const satsReal=b.observations.filter(r=>Number(r.price_brl)>0).map(r=>({...r,sats_brl:100000000/Number(r.price_brl)}));
+ graph('premium-chart',satsReal,[{key:'sats_brl',label:'satoshis por real · fonte por data',color:'#70408a'}],'Satoshis por real');
+ const mb=b.crosscheck||[],m=mb[mb.length-1],matched=m&&b.observations.find(r=>r.date===m.date);
+ $('crosscheck-status').textContent=m?`Mercado Bitcoin · BTC/BRL: R$ ${fmt(m.price_brl)} em ${date(m.date)} (${m.observed_at}, fechamento UTC). ${matched?matched.source+': R$ '+fmt(matched.price_brl)+' na mesma data civil; horários diferentes.':'Sem referência principal para a mesma data.'}`:'Mercado Bitcoin: segunda referência indisponível nesta edição; a série principal permanece identificada.';
  $('bitcoin-table').innerHTML=rs.length?[...rs].reverse().map(r=>`<tr><td>${date(r.date)}</td><td>${fmt(r.btc_brl)}<small>${esc(r.source)}</small></td><td>${fmt(r.fx,4)}</td><td>${fmt(r.sats_usd)}</td><td>${fmt(r.divergence_pct)}%</td></tr>`).join(''):'<tr><td colspan="5">Não disponível — histórico diário BTC não disponível.</td></tr>';
 }
 
@@ -141,3 +149,4 @@ $('copy-report-prompt').addEventListener('click',async()=>{
 });
 $('select-report-prompt').addEventListener('click',()=>{$('report-prompt').focus();$('report-prompt').select();$('prompt-copy-status').textContent='Texto selecionado para copiar.';});
 loadReportPrompt();
+
