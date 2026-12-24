@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T17:19:12.798549-03:00",
+  "updated_at": "2026-12-23T23:52:56.314429-03:00",
   "markets": {
     "Paranaguá": [
       {
@@ -2088,7 +2088,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-14",
             "published_at": "2026-12-14 13:02:24.838967 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655794-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850336-03:00"
           }
         },
         "fx": "5.76860"
@@ -2101,7 +2101,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-15",
             "published_at": "2026-12-15 13:07:31.17371 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655876-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850412-03:00"
           }
         },
         "fx": "5.78680"
@@ -2114,7 +2114,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-16",
             "published_at": "2026-12-16 13:10:05.138644 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655890-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850426-03:00"
           }
         },
         "fx": "5.76910"
@@ -2127,7 +2127,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-17",
             "published_at": "2026-12-17 13:10:25.413193 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655902-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850438-03:00"
           }
         },
         "fx": "5.72560"
@@ -2140,7 +2140,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-18",
             "published_at": "2026-12-18 13:04:25.465995 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655913-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850451-03:00"
           }
         },
         "fx": "5.68070"
@@ -2153,7 +2153,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-21",
             "published_at": "2026-12-21 13:03:25.727464 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655924-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850462-03:00"
           },
           "cbot": {
             "url": "https://www.noticiasagricolas.com.br/cotacoes/soja",
@@ -2214,7 +2214,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-22",
             "published_at": "2026-12-22 13:11:21.128598 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655935-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850474-03:00"
           }
         },
         "fx": "5.66350"
@@ -2227,7 +2227,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-23",
             "published_at": "2026-12-23 13:09:22.115922 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655947-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850485-03:00"
           }
         },
         "fx": "5.65680"
@@ -3926,7 +3926,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-14",
             "published_at": "2026-12-14 13:02:24.838967 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655794-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850336-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -3960,7 +3960,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-15",
             "published_at": "2026-12-15 13:07:31.17371 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655876-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850412-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -3994,7 +3994,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-16",
             "published_at": "2026-12-16 13:10:05.138644 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655890-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850426-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -4028,7 +4028,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-17",
             "published_at": "2026-12-17 13:10:25.413193 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655902-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850438-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -4062,7 +4062,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-18",
             "published_at": "2026-12-18 13:04:25.465995 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655913-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850451-03:00"
           },
           "premium": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -4089,7 +4089,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-21",
             "published_at": "2026-12-21 13:03:25.727464 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655924-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850462-03:00"
           },
           "cbot": {
             "url": "https://www.noticiasagricolas.com.br/cotacoes/soja",
@@ -4147,7 +4147,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-22",
             "published_at": "2026-12-22 13:11:21.128598 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655935-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850474-03:00"
           },
           "physical_usd_raw": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
@@ -4158,14 +4158,14 @@
           "premium_condition": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
             "date": "2026-12-22",
-            "published_at": "2026-12-23T17:00:03-03:00",
-            "consulted_at": "2026-12-23T17:19:00.177367-03:00"
+            "published_at": "2026-12-23T23:30:06-03:00",
+            "consulted_at": "2026-12-23T23:52:56.304350-03:00"
           },
           "premium": {
             "url": "https://www.theagribiz.com/wp-content/cotacoes/dados.json",
             "date": "2026-12-22",
-            "published_at": "2026-12-23T17:00:03-03:00",
-            "consulted_at": "2026-12-23T17:19:00.177367-03:00"
+            "published_at": "2026-12-23T23:30:06-03:00",
+            "consulted_at": "2026-12-23T23:52:56.304350-03:00"
           }
         },
         "fx": "5.66350",
@@ -4181,7 +4181,7 @@
             "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)?@i='12-13-2026'&@f='12-23-2026'&$format=json",
             "date": "2026-12-23",
             "published_at": "2026-12-23 13:09:22.115922 Brasília",
-            "consulted_at": "2026-12-23T17:18:59.655947-03:00"
+            "consulted_at": "2026-12-23T23:52:55.850485-03:00"
           }
         },
         "fx": "5.65680"
@@ -8911,7 +8911,8 @@
     }
   ],
   "warnings": [
-    "fetch_agricultural: HTTPError 403; captura anterior preservada"
+    "fetch_agricultural: HTTPError 403; captura anterior preservada",
+    "Santos parcial: físico ou prêmio sem fechamento anterior. Sem completar por outra data."
   ],
   "revisions": [
     {
@@ -10099,7 +10100,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-23T17:19:12.798540-03:00",
+  "last_attempt_at": "2026-12-23T23:52:56.314420-03:00",
   "collection_results": [
     {
       "source": "fetch_ptax",
@@ -10119,12 +10120,12 @@
     {
       "source": "fetch_b3",
       "status": "ok",
-      "message": "B3: 24 ajustes novos; puts sem pesquisa automática de ask"
+      "message": "B3: 0 ajustes novos; puts sem pesquisa automática de ask"
     },
     {
       "source": "fetch_binance",
       "status": "ok",
-      "message": "Binance: 1 fechamentos BTCBRL consultados; dados públicos, sem chave de conta"
+      "message": "Binance: sem novo fechamento diário"
     }
   ]
 }
