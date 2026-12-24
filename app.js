@@ -74,6 +74,8 @@ function renderBitcoin(){
  graph('premium-chart',satsReal,[{key:'sats_brl',label:'satoshis por real · fonte por data',color:'#70408a'}],'Satoshis por real');
  const mb=b.crosscheck||[],m=mb[mb.length-1],matched=m&&b.observations.find(r=>r.date===m.date);
  $('crosscheck-status').textContent=m?`Mercado Bitcoin · BTC/BRL: R$ ${fmt(m.price_brl)} em ${date(m.date)} (${m.observed_at}, fechamento UTC). ${matched?matched.source+': R$ '+fmt(matched.price_brl)+' na mesma data civil; horários diferentes.':'Sem referência principal para a mesma data.'}`:'Mercado Bitcoin: segunda referência indisponível nesta edição; a série principal permanece identificada.';
+ const fox=(b.crosscheck_foxbit||[]).at(-1);
+ $('crosscheck-status').textContent+=fox?` Foxbit · BTC/BRL: R$ ${fmt(fox.price_brl)} em ${date(fox.date)} (${fox.observed_at}, fechamento UTC).`:' Foxbit: referência indisponível nesta edição.';
  $('bitcoin-table').innerHTML=rs.length?[...rs].reverse().map(r=>`<tr><td>${date(r.date)}</td><td>${fmt(r.btc_brl)}<small>${esc(r.source)}</small></td><td>${fmt(r.fx,4)}</td><td>${fmt(r.sats_usd)}</td><td>${fmt(r.divergence_pct)}%</td></tr>`).join(''):'<tr><td colspan="5">Não disponível — histórico diário BTC não disponível.</td></tr>';
 }
 
@@ -149,4 +151,5 @@ $('copy-report-prompt').addEventListener('click',async()=>{
 });
 $('select-report-prompt').addEventListener('click',()=>{$('report-prompt').focus();$('report-prompt').select();$('prompt-copy-status').textContent='Texto selecionado para copiar.';});
 loadReportPrompt();
+
 

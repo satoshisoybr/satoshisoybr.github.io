@@ -231,6 +231,27 @@ def fetch_mercado_bitcoin(state):
  state['bitcoin_mercado_bitcoin']=[prior[d] for d in sorted(prior)]
  return f'Mercado Bitcoin: {count} fechamentos independentes BTC-BRL UTC'
 
+def fetch_foxbit(state):
+ """Referência independente BTC/BRL em candles completos, com metadados UTC."""
+ from datetime import timezone
+ url='https://api.foxbit.com.br/rest/v3/markets/btcbrl/candlesticks?interval=1d&limit=40&order_direction=DESC'
+ now=datetime.now(timezone.utc);raw=fetch(url);data=json.loads(raw)
+ if not isinstance(data,list):raise ValueError('Formato de candles Foxbit inesperado')
+ previous={r['date']:r for r in state.get('bitcoin_foxbit',[])};count=0
+ for row in data:
+  if not isinstance(row,list) or len(row)<9:raise ValueError('Candle Foxbit incompleto')
+  start=datetime.fromtimestamp(int(row[0])/1000,timezone.utc);end=datetime.fromtimestamp(int(row[5])/1000,timezone.utc)
+  if end>now:continue
+  if start.hour or start.minute or start.second or not 86399 <= (end-start).total_seconds() <= 86400:raise ValueError('Janela diária Foxbit não confirmada')
+  price=D(str(row[4]))
+  if not price.is_finite() or price<=0:raise ValueError('Preço Foxbit inválido')
+  if int(row[8])<=0:continue
+  day=start.date().isoformat()
+  if day not in previous:
+   previous[day]={'date':day,'price_brl':str(price),'source':'Foxbit','source_url':url,'observed_at':end.isoformat(),'consulted_at':now.isoformat(),'nature':'daily_close','method':'BTC/BRL; candle diário UTC; último negócio, não é oferta executável','evidence':{'response_sha256':hashlib.sha256(raw).hexdigest(),'open_time_ms':row[0],'close_time_ms':row[5],'close':str(row[4]),'trades':int(row[8])}};count+=1
+ state['bitcoin_foxbit']=[previous[d] for d in sorted(previous)]
+ return f'Foxbit: {count} fechamentos independentes BTC/BRL UTC'
+
 def build(state,today=None):
  today=today or datetime.now(TZ).date();start=today-timedelta(days=29);rows={};latest={};checks=0
  for port,raw in state['markets'].items():
@@ -273,6 +294,7 @@ def build(state,today=None):
  report['freight']['groups']=groups(report['freight']['routes'])
  report=enrich(report,json.loads((ROOT/'data/bipa_prices.json').read_text()),state.get('bitcoin_binance',[]))
  report['bitcoin']['crosscheck']=[r for r in state.get('bitcoin_mercado_bitcoin',[]) if report['window_start']<=r['date']<=report['window_end']]
+ report['bitcoin']['crosscheck_foxbit']=[r for r in state.get('bitcoin_foxbit',[]) if report['window_start']<=r['date']<=report['window_end']]
  return report
 
 def fmt(x,n=2):return 'N/D' if x is None else f'{D(str(x)):,.{n}f}'.replace(',','|').replace('.',',').replace('|','.')
@@ -320,7 +342,7 @@ def main():
   if state['config']['paranagua_shipment']=='Novembro/26' and datetime.now(TZ).strftime('%Y-%m')=='2026-12':
    state['config']['paranagua_shipment']='Dezembro/26'
   recover_agricultural(state)
-  for fn in [fetch_ptax,fetch_agricultural,fetch_santos,fetch_b3,fetch_binance,fetch_mercado_bitcoin]:
+  for fn in [fetch_ptax,fetch_agricultural,fetch_santos,fetch_b3,fetch_binance,fetch_mercado_bitcoin,fetch_foxbit]:
    checkpoint=deepcopy(state)
    try:results.append({'source':fn.__name__,'status':'ok','message':fn(state)})
    except Exception as exc:
@@ -337,4 +359,5 @@ def main():
   if any(r['status']=='ok' for r in results):state['updated_at']=stamp()
  report=publish(state);save(STATE,state);print(json.dumps({'edition':report['edition'],'checks':report['quality'],'warnings':state.get('warnings',[]),'latest':{p:(r['date'] if r else None) for p,r in report['latest'].items()}},ensure_ascii=False))
 if __name__=='__main__':main()
+
 
